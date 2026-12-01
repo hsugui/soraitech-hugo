@@ -2,6 +2,7 @@
 title: "API REST com Java e Spring Boot (Parte 4)"
 date: "2023-11-02T18:54:07Z"
 slug: "api-rest-com-java-e-spring-boot-parte-4"
+featureimage: "sorai-covers/2023/11/p4.png"
 url: "/api-rest-com-java-e-spring-boot-parte-4/"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
@@ -9,40 +10,10 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 #### Um passo a passo para você aprender a fazer uma API REST com Java e Spring Boot do começo ao fim — Parte 4: Métodos PUT e DELETE
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-9bb079">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Método PUT](#Método_PUT)
 - [Método DELETE](#Método_DELETE)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1487_053738-7c">
 
@@ -58,9 +29,11 @@ Esta é a parte 4 da série ***API REST com Java e Spring Boot***. Se você che
 
 A fim de termos um CRUD completo, nesta parte faremos a implementação do “U” —u*pdate* (atualizar) — e do “D” — *delete* (remover).
 
+![API REST com Java e Spring Boot](/wp-content/uploads/2023/11/p4.png)
+
 Tal como fizemos com o *Create* (criar) e com o *Read* (ler), a implementação aqui também é bastante simples. Como já explicamos o que é um DTO e como se dá a transferência dos dados entre as camadas (*controller*, *service* e* repository*), vamos nos reter aqui à criação dos métodos no Service e como eles serão chamados no Controller.
 
-## Método PUT
+## Método PUT {legacyAnchor="Método_PUT"}
 
 Na classe UserService, vamos chamar o nosso método de atualização de *updateById*, que retorna um UserDto. Ele recebe como parâmetros um UserUpdateForm e o id. Precisamos de um novo DTO, específico para o *update*, pois nossa aplicação permitirá que o usuário modifique apenas seu nome e seu e-mail, mas não seu CPF e nem sua data de nascimento.
 
@@ -85,7 +58,7 @@ Voltando à classe de serviço, vemos que o método *updateById* primeiramente
 
 Por fim, na classe do Controller basta utilizarmos a anotação @PutMapping sobre o método e passar como parâmetro o caminho. Esse método, também chamado de *updateById*, recebe os mesmos parâmetros que vimos no Service, porém agora com o @RequestBody e o @PathVariable, que já foram explicados anteriormente. Depois só precisamos retornar o UserDto que foi criado, utilizando para isso o userService.
 
-## Método DELETE
+## Método DELETE {legacyAnchor="Método_DELETE"}
 
 Remover um usuário é bastante simples. Como não adicionaremos informação no banco, não precisamos criar um novo DTO. Para deletar um usuário com base em seu id, basta utilizarmos o método *existsById* (para verificar se o id passado existe) e então remover o objeto que possui esse id com o método *deleteById*. Ambos os métodos já vêm prontos do Repository.
 

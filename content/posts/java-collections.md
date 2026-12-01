@@ -2,6 +2,7 @@
 title: "Java Collections"
 date: "2025-08-18T11:26:33Z"
 slug: "java-collections"
+featureimage: "sorai-covers/2025/08/collections.png"
 url: "/java-collections/"
 categories: ["Portfolio", "Português"]
 tags: ["collections", "java", "oop", "programacao"]
@@ -15,30 +16,7 @@ Se você está começando em Java e Orientação a Objetos, dê uma olhada no po
 
 Você pode encontrar a parte prática (código e exercícios) no post <a href="https://soraitech.com/java-object-oriented-programming/" target="_blank" rel="noreferrer noopener">Java &amp; Object-Oriented Programming</a>.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-805b49">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [O que são Collections?](#O_que_são_Collections?)
   - [Hierarquia das Collections](#Hierarquia_das_Collections)
     - [ArrayList](#ArrayList)
@@ -47,16 +25,9 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="
     - [HashMap](#HashMap)
 - [Generics](#Generics)
 - [Fontes](#Fontes)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## O que são Collections?
+## O que são Collections? {legacyAnchor="O_que_são_Collections?"}
 
 Em Java, **Collection** é um framework que fornece uma arquitetura para **armazenar e manipular um determinado grupo de objetos**. Uma *Collection* representa uma unidade de objetos, ou seja, um **grupo**.
 
@@ -64,13 +35,13 @@ Por meio das *Collections*, nós podemos realizar operações em dados, tais com
 
 O framework fornece muitas **interfaces** (*Set*, *List*, *Queue*, *Deque*) e **classes** (*ArrayList*, *Vector*, *LinkedList*, *PriorityQueue*, *HashSet*, *LinkedHashSet*, *TreeSet*).
 
-### Hierarquia das Collections
+### Hierarquia das Collections {legacyAnchor="Hierarquia_das_Collections"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2025/08/image-9.png" class="wp-image-1928" />
 </figure>
 
-#### ArrayList
+#### ArrayList {legacyAnchor="ArrayList"}
 
 *ArrayList* é a classe mais usada para lidar com listas – mas não significa que é sempre a melhor.
 
@@ -104,7 +75,7 @@ LinkedList Vantagem: bastante rápida para adicionar e remover elementos no iní
 
 </div>
 
-## Map Interface
+## Map Interface {legacyAnchor="Map_Interface"}
 
 A interface **Map** faz parte do framework de Collections, mas não herda a interface de **Collection**.
 
@@ -116,7 +87,7 @@ Um Map contém **chaves únicas** (não podem se repetir).
 
 Um Map será útil quando você precisar buscar, atualizar ou excluir elementos com base em uma chave.
 
-### Hierarquia dos Maps
+### Hierarquia dos Maps {legacyAnchor="Hierarquia_dos_Maps"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2025/08/image-10.png" class="wp-image-1929" />
@@ -130,7 +101,7 @@ Um mapa **não permite chaves duplicadas**, mas **podemos ter valores duplicados
 
 Para percorrer um Map, podemos convertê-lo em Set (métodos `keySet()` e `entrySet()`), ou usar o método `forEach()`, do <a href="https://soraitech.com/inovacoes-do-java-8/" target="_blank" rel="noreferrer noopener">Java 8</a>.
 
-#### HashMap
+#### HashMap {legacyAnchor="HashMap"}
 
 Principais ações:
 
@@ -141,7 +112,7 @@ Principais ações:
 - remover elementos,
 - obter tamanho.
 
-## Generics
+## Generics {legacyAnchor="Generics"}
 
 Os **Generics** em Java são tipos parametrizados. A ideia é permitir que tipos (*Integer*, *String*, *Boolean*,etc., e *tipos criados pelo desenvolvedor*) sejam um parâmetro para métodos, classes e interfaces.
 
@@ -157,7 +128,7 @@ Para criar objetos de uma classe genérica, usamos a seguinte sintaxe:
 TipoBase <Tipo> obj = new TipoBase<>()
 ```
 
-## Fontes
+## Fontes {legacyAnchor="Fontes"}
 
 - <a href="https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html" target="_blank" rel="noreferrer noopener">Oracle (ArrayList)</a>
 - <a href="https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html" target="_blank" rel="noreferrer noopener">Oracle (HashMap)</a>

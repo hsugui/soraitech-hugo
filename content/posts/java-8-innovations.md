@@ -2,6 +2,7 @@
 title: "Java 8 Innovations"
 date: "2025-08-17T00:17:30Z"
 slug: "java-8-innovations"
+featureimage: "sorai-covers/2025/08/java.jpg"
 url: "/java-8-innovations/"
 categories: ["English", "Portfolio"]
 tags: ["java", "programming", "workshop"]

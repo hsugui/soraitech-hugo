@@ -5,46 +5,30 @@ slug: "privacy"
 url: "/privacy/"
 ---
 
-## Comments
+This policy describes how the Sorai Tech website handles information when you browse, search, play embedded media, or contact us.
 
-When visitors leave comments on the site, we collect the data shown in the comment form, as well as the visitor’s IP address and browser data, to help detect spam.
+## Hosting and Site Search
 
-An anonymized string of characters generated from your email (also called a hash) may be sent to Gravatar to check if you are using the service. Gravatar’s privacy policy is available here: <https://automattic.com/privacy/>. After your comment is approved, your profile picture becomes publicly visible alongside your comment.
+Sorai Tech is a static site hosted on GitHub Pages. GitHub says it logs and stores visitors’ IP addresses for security, including visits by people who are signed out. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-## Media
+When you open site search, your browser fetches a public index of site content from the same host. Search terms are matched in your browser and are not sent to a search provider.
 
-If you upload images to the site, avoid uploading images that contain embedded location data (EXIF GPS). Visitors can download these images from the site and extract their location data.
+## Analytics and Browser Storage
 
-## Cookies
+Sorai Tech has no site analytics or advertising scripts enabled. Browsing and searching the site do not require Sorai Tech cookies. The theme checks for a previously saved appearance setting in local storage. The current site uses a fixed appearance and offers no appearance control.
 
-When you leave a comment on the site, you may opt to save your name, email, and website in cookies. This is for your convenience, so you won’t need to fill in your details again when you make another comment. These cookies last one year.
+## Embedded Media
 
-If you have an account and log in to this site, a temporary cookie is created to determine if your browser accepts cookies. It does not contain any personal data and is discarded when you close your browser.
+Some posts embed YouTube, Spotify, and Apple Podcasts players. Your browser contacts the relevant provider when its player loads, which can happen before you press Play. Some players load as you approach them while scrolling. Providers can receive connection and device information, and interacting with a player can generate additional playback requests. Providers may use cookies or similar browser storage, subject to your browser settings and their own policies. Apple Podcasts playback can also connect to the podcast’s audio host.
 
-When you log in, we also create several cookies to save your account data and screen display choices. Login cookies last two days, and screen option cookies last one year. If you select “Remember Me,” your login will persist for two weeks. If you log out, login cookies are removed.
+- [Google Privacy Policy for YouTube](https://policies.google.com/privacy)
+- [Spotify Privacy Policy](https://www.spotify.com/legal/privacy-policy/) · [Spotify Cookies Policy](https://www.spotify.com/legal/cookies-policy/)
+- [Apple Podcasts web player privacy notice](https://www.apple.com/legal/privacy/data/en/apple-podcasts-web/) · [Apple Podcasts embed player documentation](https://podcasters.apple.com/support/5619-apple-podcasts-embed-player)
 
-If you edit or publish an article, an additional cookie will be saved in your browser. This cookie does not include any personal data; it simply indicates the ID of the post you just edited. It expires after one day.
+## Contact
 
-## Embedded Media from Other Sites
+For privacy inquiries, the contact options are [contact@soraitech.com](mailto:contact@soraitech.com) and, as an alternative, [LinkedIn](https://www.linkedin.com/in/hsuguihura/). LinkedIn’s privacy policy applies to information you share through its service.
 
-Articles on this site may include embedded content such as videos, images, articles, etc. Embedded content from other sites behaves exactly as if the visitor were visiting the other site.
+## External Links and Affiliate Disclosure
 
-These sites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with the embedded content, including your interaction if you have an account and are logged in on that site.
-
-## How Long We Retain Your Data
-
-If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can automatically recognize and approve any follow-up comments instead of holding them in moderation.
-
-For users who register on our site (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Site administrators can also see and edit this information.
-
-## Your Data Rights
-
-If you have an account on this site or have left comments, you can request an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are required to keep for administrative, legal, or security purposes.
-
-## Affiliate Disclosure
-
-This site contains affiliate links. This means Sorai Tech may earn a commission if you click on one of these links and make a purchase. This will not result in any additional cost to you. Opinions expressed about the linked products or services are based on our experience and research.
-
-We strive to recommend products and services we believe are high-quality and relevant to our readers. However, it is important that you do your own research and assessment before making any purchase.
-
-By clicking an affiliate link and making a purchase, you help keep this site running and allow us to provide the best content possible. We greatly appreciate your support.
+Some links, including links in Recommended Reads, are Amazon affiliate links. Sorai Tech may earn a commission from qualifying purchases. When you follow an affiliate link, Amazon can use it to attribute referrals and purchases. The destination’s privacy practices apply after you follow an external link. [Amazon Associates Program Policies](https://affiliate-program.amazon.com/help/operating/policies)

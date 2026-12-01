@@ -3,6 +3,9 @@ title: "Henrique S. | Software Engineer"
 date: "2023-05-28T20:14:54Z"
 slug: "home"
 url: "/"
+build:
+  render: never
+  list: never
 ---
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-459_a681c1-52">

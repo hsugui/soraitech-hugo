@@ -2,6 +2,7 @@
 title: "E-Commerce Website Replica"
 date: "2025-08-16T22:05:14Z"
 slug: "e-commerce-website-replica"
+featureimage: "sorai-covers/2025/08/replica1-1024x523.jpg"
 url: "/e-commerce-website-replica/"
 categories: ["English", "Portfolio"]
 tags: ["ecommerce", "front-end", "javascript", "replica"]

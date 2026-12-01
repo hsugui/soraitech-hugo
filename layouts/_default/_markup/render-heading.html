@@ -3,6 +3,11 @@
     {{ if and (ne .Anchor $anchor) (in (slice "REST" "Spring" "Spring_Boot_DevTools" "DTO" "Prensa") .Anchor) }}
     <div id="{{ .Anchor }}" class="anchor"></div>
     {{ end }}
+    {{ with .Attributes.legacyanchor }}
+        {{ if ne . $anchor }}
+        <div id="{{ . }}" class="anchor"></div>
+        {{ end }}
+    {{ end }}
     <div id="{{ $anchor }}" class="anchor"></div>
     {{ if .Page.Params.showHeadingAnchors | default (.Page.Site.Params.article.showHeadingAnchors | default true) }}
     <span

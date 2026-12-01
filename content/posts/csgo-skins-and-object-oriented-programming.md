@@ -2,6 +2,7 @@
 title: "CS:GO Skins and Object Oriented Programming"
 date: "2025-08-17T19:57:29Z"
 slug: "csgo-skins-and-object-oriented-programming"
+featureimage: "sorai-covers/2025/08/CS1.jpg"
 url: "/csgo-skins-and-object-oriented-programming/"
 categories: ["Articles", "English"]
 tags: ["csgo", "java", "oop", "skins"]
@@ -291,9 +292,19 @@ In this program we can notice a few things. As we said above, to create a weapon
 
 Additionally, we can notice that the same skin can be applied to different weapons — as is the case with Asiimov, which exists on all three rifles — and also that weapons of the same type can have different skins.
 
+![CS3](/wp-content/uploads/2025/08/CS3-1024x576.jpg)
+
+![CS4](/wp-content/uploads/2025/08/CS4-1024x576.jpg)
+
+![CS5](/wp-content/uploads/2025/08/CS5.jpg)
+
 *AK-47, M4A4 and AWP: Asiimov*
 
 Another noticeable thing is the fact that a weapon, after being created, will remain with its skin throughout the entire match, since it is not possible to make this kind of change (the definition of the skin is restricted to the constructor). Therefore, if a player enters a match with a weapon that has a certain skin, every purchase of that weapon made by him throughout the match will only have that skin until the end.
+
+![CS6](/wp-content/uploads/2025/08/CS6-1024x576.jpg)
+
+![CS7](/wp-content/uploads/2025/08/CS7-1024x576.jpg)
 
 *AK-47 and AWP: Redline*
 

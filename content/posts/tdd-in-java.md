@@ -2,6 +2,7 @@
 title: "TDD in Java"
 date: "2025-08-17T15:59:29Z"
 slug: "tdd-in-java"
+featureimage: "sorai-covers/2025/08/Java-TDD.jpg"
 url: "/tdd-in-java/"
 categories: ["English", "Portfolio"]
 tags: ["hamcrest", "java", "testing"]

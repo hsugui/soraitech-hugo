@@ -2,6 +2,7 @@
 title: "Livros grátis no Kindle: 3 formas de baixar"
 date: "2023-07-04T21:13:20Z"
 slug: "livros-gratis-no-kindle-3-formas-de-obter"
+featureimage: "sorai-covers/2023/07/Kindle-1024x678.jpg"
 url: "/livros-gratis-no-kindle-3-formas-de-obter/"
 categories: ["Articles"]
 tags: ["como fazer", "kindle", "tecnologia"]
@@ -15,30 +16,7 @@ Você usa Kindle, mas não quer gastar dinheiro comprando livros? Pois saiba que
 
 Neste artigo, vamos mostrar como encontrar livros gratuitos para o seu Kindle, seja diretamente no seu dispositivo, seja em sites externos. E tudo isso sem precisar instalar nada: nenhum programa e nenhuma extensão.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-73b30c">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Veja 3 formas de baixar livros digitais gratuitos e enviá-los para o seu dispositivo Kindle (ou ler no seu smartphone ou computador)](#Veja__formas_de_baixar_livros_digitais_gratuitos_e_enviá-los_para_o_seu_dispositivo_Kindle_ou_ler_no_seu_smartphone_ou_computador)
 - [1. Loja Kindle](#_Loja_Kindle)
 - [Tá, escolhi um livro. E agora?](#Tá,_escolhi_um_livro_E_agora?)
@@ -48,16 +26,9 @@ Neste artigo, vamos mostrar como encontrar livros gratuitos para o seu Kindle, s
   - [Transferência via cabo USB](#Envio_via_cabo_USB)
 - [3. Promoções e ofertas especiais](#_Promoções_e_Ofertas_Especiais)
 - [Conclusão](#Conclusão)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## Como baixar livros grátis no Kindle?
+## Como baixar livros grátis no Kindle? {legacyAnchor="Veja__formas_de_baixar_livros_digitais_gratuitos_e_enviá-los_para_o_seu_dispositivo_Kindle_ou_ler_no_seu_smartphone_ou_computador"}
 
 Existem duas principais formas de baixar livros grátis e disponibilizá-los no Kindle. A primeira é baixando o livro diretamente na Loja Kindle (isso pode ser feito tanto pelo site da Amazon, quanto no próprio aparelho Kindle). A segunda é baixando o livro em um site externo e transferi-lo para o Kindle. Caso o formato baixado não seja compatível, é possível fazer a conversão do livro para um formato aceito pelo aparelho.
 
@@ -65,7 +36,7 @@ Se você não tiver um aparelho Kindle, não tem problema. É possível acessar 
 
 Afinal, quem disse que a leitura de qualidade precisa ser cara? Então vamos para o que interessa.
 
-### 1. Loja Kindle
+### 1. Loja Kindle {legacyAnchor="_Loja_Kindle"}
 
 A Loja Kindle da Amazon tem vários livros gratuitos disponíveis para você. A maneira mais fácil de encontrar esses livros é indo direto para o <a href="https://amzn.to/44750H6" target="_blank" rel="noreferrer noopener">site da Amazon</a> e procurar por “*livros grátis*”, “*ebook gratuito*”, ou coisas do tipo. Vários livros com o preço de **R\$ 0,00** serão listados.
 
@@ -100,7 +71,7 @@ Aqui você poderá encontrar todos os livros gratuitos, inclusive podendo buscar
 
 Existe uma miríade de temas, tipos e épocas. Desde grandes clássicos da literatura até best-sellers contemporâneos. Então pode ficar tranquilo, pois você com certeza vai encontrar alguma coisa que te agrade.
 
-#### Tá, escolhi um livro. E agora?
+#### Tá, escolhi um livro. E agora? {legacyAnchor="Tá,_escolhi_um_livro_E_agora?"}
 
 Após escolher e clicar em um livro de sua preferência, você será direcionado à página do livro. Nessa página, confirme se o livro está realmente por R\$ 0,00 e não pertence ao Kindle Unlimited. Caso afirmativo, você pode simplesmente clicar no botão "**Comprar agora com 1-clique**".
 
@@ -128,7 +99,7 @@ De qualquer forma, ao clicar no botão de compra, você vai automaticamente adqu
 
 Se você tem um aparelho Kindle conectado à internet, o livro que você acabou de "comprar" vai aparecer direto na sua biblioteca. Agora é só relaxar e começar a curtir o livro!
 
-### 2. Projetos de Domínio Público e arquivos externos
+### 2. Projetos de Domínio Público e arquivos externos {legacyAnchor="_Projetos_de_Domínio_Público"}
 
 Outra ótima fonte de livros grátis no Kindle são os projetos de domínio público. O <a href="https://www.gutenberg.org/" target="_blank" rel="noreferrer noopener">Project Gutenberg</a> é um excelente exemplo disso, oferecendo uma ampla coleção de obras clássicas que já estão **livres de direitos autorais**. A maioria dos livros está em inglês, mas há também uma quantidade enorme de livros em diversas outras línguas, inclusive o português.
 
@@ -147,11 +118,11 @@ O projeto disponibiliza os livros em diversos formatos, incluindo os compatívei
 
 Caso você tenha obtido o livro de alguma outra fonte – autores independentes, outros sites, ou até mesmo PDFs e outros formatos de arquivo – também é possível enviá-lo para o seu Kindle.
 
-#### Tá, baixei o livro. Como posso transferir para o Kindle?
+#### Tá, baixei o livro. Como posso transferir para o Kindle? {legacyAnchor="Como_transferir_livros_baixados_para_o_Kindle?"}
 
 Existem diferentes formas de enviar livros para o seu Kindle, dependendo do formato dos arquivos e das suas preferências. Dois dos métodos mais utilizados são 1) *envio por e-mail* e 2) *transferência via cabo USB*.
 
-##### Envio por e-mail
+##### Envio por e-mail {legacyAnchor="Envio_por_e-mail"}
 
 ###### Configurando seu e-mail Kindle
 
@@ -161,7 +132,7 @@ Seu Kindle tem um endereço de e-mail exclusivo que permite o envio de arquivos 
 <img src="/wp-content/uploads/2023/07/image-11.png" class="wp-image-1216" alt="Menu Amazon" />
 </figure>
 
-Nesse menu, clique em "**Dispositivos**" e você verá seu Kindle listado. Então, basta clicar em seu dispositivo e ver seu e-mail Kindle, que terá o formato "*seu_email@kindle.com*"*.*
+Nesse menu, clique em "**Dispositivos**" e você verá seu Kindle listado. Então, basta clicar em seu dispositivo e ver seu e-mail Kindle, que terá o formato "`seu_email@kindle.com`"*.*
 
 <figure class="wp-block-image size-full">
 <img src="/wp-content/uploads/2023/07/image-12.png" class="wp-image-1217" alt="Menu Amazon - Kindle" />
@@ -199,7 +170,7 @@ Para enviar um livro por e-mail, siga os seguintes passos:
 
 Esse processo pode demorar algumas horas, ou até dias, dependendo do tamanho e da quantidade dos arquivos enviados. Mantenha seu aparelho Kindle conectado à internet, pois em algum momento os novos livros aparecerão na biblioteca. Caso tenha dúvidas sobre o procedimento e sobre os requisitos para o envio, leia a <a href="https://amzn.to/3OyOKJp" target="_blank" rel="noreferrer noopener nofollow sponsored">Ajuda do conteúdo do Kindle</a> no site da Amazon.
 
-##### Transferência via cabo USB
+##### Transferência via cabo USB {legacyAnchor="Envio_via_cabo_USB"}
 
 <figure class="wp-block-image aligncenter size-full">
 <a href="https://amzn.to/3DURZG4" target="_blank" rel="noreferrer noopener"><img src="/wp-content/uploads/2023/07/image-15.png" class="wp-image-1223" alt="Cabo USB" /></a>
@@ -233,7 +204,7 @@ Se preferir enviar seus ebooks de forma mais "manual", você poderá utilizar um
 
 Pronto, agora seus novos livros já estão na sua biblioteca Kindle!
 
-### 3. Promoções e ofertas especiais
+### 3. Promoções e ofertas especiais {legacyAnchor="_Promoções_e_Ofertas_Especiais"}
 
 Uma dica bônus de como conseguir livros grátis é ficar atendo às promoções e ofertas especiais na loja Kindle. A Amazon frequentemente disponibiliza livros digitais gratuitos por tempo limitado ou com preços reduzidos. Muitas vezes isso acontece em datas especiais, como Black Friday, Dia dos Namorados, Dia das Mães, Dia dos Pais, Dia das Crianças, Natal, etc.
 
@@ -245,7 +216,7 @@ Há também sempre disponível a seção de "**Ofertas do Dia**" no site da Amaz
 
 Então não deixe de aproveitar essas oportunidades para ampliar sua biblioteca, baixando livros dos seus gêneros e autores favoritos, ou até mesmo descobrindo novos gêneros e autores.
 
-### Conclusão
+### Conclusão {legacyAnchor="Conclusão"}
 
 <figure class="wp-block-image aligncenter size-large">
 <img src="/wp-content/uploads/2023/07/Kindle-1024x678.jpg" class="wp-image-1232" alt="Livros grátis no Kindle" />

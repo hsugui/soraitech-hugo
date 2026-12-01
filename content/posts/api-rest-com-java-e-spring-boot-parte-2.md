@@ -2,6 +2,7 @@
 title: "API REST com Java e Spring Boot (Parte 2)"
 date: "2023-11-02T18:46:47Z"
 slug: "api-rest-com-java-e-spring-boot-parte-2"
+featureimage: "sorai-covers/2023/11/p2.png"
 url: "/api-rest-com-java-e-spring-boot-parte-2/"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
@@ -9,30 +10,7 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 #### Um passo a passo para você aprender a fazer uma API REST com Java e Spring Boot do começo ao fim — Parte 2: Classes, camadas e endpoint
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-9b8633">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Trabalhando com o endpoint de Usuários](#Trabalhando_com_o_endpoint_de_Usuários)
   - [Controller](#Controller)
   - [Service](#Service)
@@ -43,14 +21,7 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
   - [Form](#Form)
   - [Bean Validation](#Bean_Validation)
   - [De volta ao Controller](#De_volta_ao_Controller)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1467_2bffc2-86">
 
@@ -65,6 +36,8 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 Esta é a parte 2 da série ***API REST com Java e Spring Boot***. Se você chegou direto aqui, comece pela <a href="https://soraitech.com/api-rest-com-java-e-spring-boot-parte-1/" target="_blank" rel="noreferrer noopener">parte 1</a>.
 
 Aqui trataremos da criação da API em si, com base na utilização das ferramentas mencionadas anteriormente.
+
+![API REST com Java e Spring Boot](/wp-content/uploads/2023/11/p2.png)
 
 Logo após a importação do projeto criado por meio do Spring Initializr, vemos que foi automaticamente criada uma classe dentro do pacote principal do projeto. Essa classe é formada pela composição do nome do projeto (no nosso caso, “*RestApi*”) com a palavra “*Application*”.
 
@@ -109,11 +82,11 @@ Os métodos *getters* e *setters* de todos seus atributos e também os méto
 
 O objetivo do *endpoint* é cadastrar usuários, isto é, devemos utilizar — no contexto REST e HTTP — o método POST para registrar os dados no banco. Para fins de consulta devemos também utilizar o método GET. Já para atualizar e para deletar algum registro, utilizamos os métodos PUT e DELETE, respectivamente. Por ora, trabalharemos apenas com GET e POST. É isto que veremos a seguir.
 
-## Trabalhando com o endpoint de Usuários
+## Trabalhando com o endpoint de Usuários {legacyAnchor="Trabalhando_com_o_endpoint_de_Usuários"}
 
 A fim de que o User se conecte com o servidor, precisamos criar um *controller* para o usuário. Para isso, criamos a classe UserController no pacote *com.example.rest.controller*.
 
-### Controller
+### Controller {legacyAnchor="Controller"}
 
 O *controller* serve para mapear o endereço que, quando chamado, devolverá os usuários cadastrados (GET) ou possibilitará sua inserção, atualização ou remoção do sistema (POST, PUT, DELETE).
 
@@ -130,7 +103,7 @@ A primeira serve para indicar ao Spring que a classe se trata de um *controller
 
 A segunda anotação apenas indica para o Spring o mapeamento da classe.
 
-### Service
+### Service {legacyAnchor="Service"}
 
 Podemos observar também o atributo userService anotado com @Autowired. Nesta arquitetura que estamos usando, o *service *é a camada na qual ficará contida toda a nossa lógica.
 
@@ -143,7 +116,7 @@ Nosso service terá a lógica dos métodos <a href="https://angelopublio.com.br
 
 Aqui utilizamos a anotação @Service para indicar ao Spring que essa classe se trata de um serviço. Também precisamos injetar, por meio da anotação @Autowired, um userRepository.
 
-### Repository
+### Repository {legacyAnchor="Repository"}
 
 O *repository* é uma interface que herda diversos métodos já prontos e abstraídos de outra interface. Isso nos poupa o trabalho de ficar criando métodos para as operações CRUD que lidam com o banco de dados em nosso projeto.
 
@@ -158,7 +131,7 @@ E é só isso. Ao declaramos um *userRepository* em nosso Service, praticamente 
 
 Agora vamos voltar ao Controller e analisar os métodos GET e POST.
 
-### Método GET
+### Método GET {legacyAnchor="Método_GET"}
 
 Os métodos *list* e *findById* têm a anotação @GetMapping, a qual indica que estes são os métodos que serão chamados quando utilizarmos o GET no endereços mapeados para “/user” e “user/{id}”, respectivamente. Podemos observar também que os métodos, utilizando o *service*, retornam objetos do tipo UserDto. A anotação @PathVariable no método de busca por id serve para indicar ao Spring que seu parâmetro é o mesmo que foi passado em @GetMapping.
 
@@ -189,7 +162,7 @@ Dessa forma, para retornarmos devidamente objetos UserDto nos métodos do Contro
 <figcaption aria-hidden="true">Métodos de conversão na classe UserService</figcaption>
 </figure>
 
-### Método POST
+### Método POST {legacyAnchor="Método_POST"}
 
 Outro método contido na classe UserController é o *register*, que recebe a anotação @PostMapping e retorna um UserDto.
 
@@ -207,17 +180,17 @@ Vemos que o método *register* recebe um parâmetro do tipo UserForm. A classe
 <figcaption aria-hidden="true">Classe UserForm</figcaption>
 </figure>
 
-### Form
+### Form {legacyAnchor="Form"}
 
 Da mesma forma que a classe UserDto, a classe UserForm contém atributos de User e a anotação @Data do Lombok. Além disso, podemos ver anotações sobre os atributos. A @JsonFormat, tal como vimos em UserDto, serve para especificarmos o padrão de passagem de parâmetros no JSON. As outras anotações fazem parte do *Bean Validation*, que adicionamos como dependência na criação do projeto, por meio da <a href="https://www.baeldung.com/spring-boot-bean-validation" target="_blank" rel="noreferrer noopener"><strong>Validation</strong></a>.
 
-### Bean Validation
+### Bean Validation {legacyAnchor="Bean_Validation"}
 
 *Bean Validation* é uma especificação do Java que se integra com o Spring. Ela permite que a validação seja feita por meio de anotações, o que nos poupa muito tempo e trabalho. Assim, não precisamos escrever código para cada validação, com “*ifs* e *elses*” espalhados por nossas classes.
 
 Então, se quisermos confirmar que o atributo enviado via POST não é nulo, é só utilizarmos @NotNull. Para atributos vazios, utilizamos @NotBlank. E ainda temos anotações mais específicas, como a @CPF e a @Email, que verificam a validade dos dados passados. Existem <a href="https://www.baeldung.com/javax-validation" target="_blank" rel="noreferrer noopener">muitas outras anotações</a> que podem ser aproveitadas.
 
-### De volta ao Controller
+### De volta ao Controller {legacyAnchor="De_volta_ao_Controller"}
 
 Seguindo no método *register* do UserController, vemos que o parâmetro userForm tem as anotações @RequestBody e @Valid na frente. Esta última é necessária para o funcionamento das validações do *Bean Validation*. A primeira é necessária para avisar ao Spring que, por se tratar de um POST, os parâmetros devem ser obtidos no corpo da requisição (e não na URL, como no método GET).
 

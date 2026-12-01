@@ -18,6 +18,13 @@ buildFuture = false
 
 enableEmoji = true
 
+[[cascade]]
+  [cascade.target]
+    kind = "page"
+    path = "/posts/**"
+  [cascade.params]
+    showPagination = true
+
 # googleAnalytics = "G-XXXXXXXXX"
 
 [pagination]
