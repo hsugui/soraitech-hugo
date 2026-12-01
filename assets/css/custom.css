@@ -554,9 +554,9 @@ html:has(.sorai-mobile-menu[open]) {
 
 .sorai-books-disclosure {
   margin: 0 auto 1rem;
-  max-width: 54ch;
   color: var(--sorai-gray);
-  font-size: 0.9rem;
+  font-size: 0.7rem;
+  font-style: italic;
   text-align: center;
 }
 
@@ -599,6 +599,10 @@ html:has(.sorai-mobile-menu[open]) {
   margin-top: auto;
   display: grid;
   gap: 0.25rem;
+}
+
+.sorai-book-action p {
+  font-size: 0.5rem;
 }
 
 .sorai-book-link {
