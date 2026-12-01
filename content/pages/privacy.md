@@ -3,6 +3,8 @@ title: "Privacy Policy"
 date: "2023-05-28T21:45:07Z"
 slug: "privacy"
 url: "/privacy/"
+aliases:
+  - /privacidade/
 ---
 
 This policy describes how the Sorai Tech website handles information when you browse, search, play embedded media, or contact us.
