@@ -1,4 +1,4 @@
-{{ $icons := dict "medium" "icon_medium2.png" }}
+{{ $icons := dict "medium" "icon_medium2.png" "email" "icon_email.png" }}
 {{ range .Site.Menus.social }}
   <a href="{{ .URL }}" aria-label="{{ .Name }}">
     {{ $icon := string .Pre }}

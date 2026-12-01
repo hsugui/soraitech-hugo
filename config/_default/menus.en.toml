@@ -52,3 +52,8 @@
   pre = "medium"
   url = "https://hens.medium.com/"
   weight = 30
+[[social]]
+  name = "Email"
+  pre = "email"
+  url = "mailto:contact@soraitech.com"
+  weight = 40

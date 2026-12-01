@@ -27,7 +27,7 @@ Some posts embed YouTube, Spotify, and Apple Podcasts players. Your browser cont
 
 ## Contact
 
-The [Contact page]({{< relref "pages/contact.md" >}}) links to Sorai Tech profiles on GitHub, LinkedIn, and Medium. If you contact us through one of those services, its privacy policy applies to the information you share there.
+For privacy inquiries, the contact options are [contact@soraitech.com](mailto:contact@soraitech.com) and, as an alternative, [LinkedIn](https://www.linkedin.com/in/hsuguihura/). LinkedIn’s privacy policy applies to information you share through its service.
 
 ## External Links and Affiliate Disclosure
 

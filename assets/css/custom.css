@@ -180,6 +180,10 @@ main :is(h1, h2) {
   --sorai-glyph-scale: 84%;
 }
 
+.sorai-social-glyph-email {
+  --sorai-glyph-scale: 96%;
+}
+
 .sorai-header .sorai-social button svg {
   width: 1.35rem;
   height: 1.35rem;
@@ -599,7 +603,7 @@ html:has(.sorai-mobile-menu[open]) {
 
 .sorai-contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(1rem, 3vw, 3rem);
 }
 
