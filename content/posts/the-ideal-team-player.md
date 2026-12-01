@@ -2,6 +2,7 @@
 title: "The Ideal Team Player"
 date: "2025-08-17T20:25:46Z"
 slug: "the-ideal-team-player"
+featureimage: "sorai-covers/2025/08/Teamplayer-650x1024.jpg"
 url: "/the-ideal-team-player/"
 categories: ["Articles", "English"]
 tags: ["communication", "teamplay", "teamwork"]

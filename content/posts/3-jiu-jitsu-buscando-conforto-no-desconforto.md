@@ -2,6 +2,7 @@
 title: "#3 – Jiu-jítsu: buscando conforto no desconforto"
 date: "2025-08-28T10:05:38Z"
 slug: "3-jiu-jitsu-buscando-conforto-no-desconforto"
+featureimage: "sorai-covers/2025/08/EP-3-BJJ.jpg"
 url: "/3-jiu-jitsu-buscando-conforto-no-desconforto/"
 categories: ["Português", "T Wave Podcast"]
 tags: ["bjj", "jiu-jitsu", "zona de conforto"]

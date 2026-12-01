@@ -2,6 +2,7 @@
 title: "Consumindo API com Java, Spring Boot e Gradle"
 date: "2023-11-04T21:23:18Z"
 slug: "consumindo-api-com-java-spring-boot-e-gradle"
+featureimage: "sorai-covers/2023/10/ghibli.jpg.webp"
 url: "/consumindo-api-com-java-spring-boot-e-gradle/"
 categories: ["Articles", "Português"]
 tags: ["api", "gradle", "java", "rest", "spring"]
@@ -9,30 +10,7 @@ tags: ["api", "gradle", "java", "rest", "spring"]
 
 #### Consumindo API com Java, Spring Boot e Gradle: um passo a passo simples e direto, utilizando a API do Studio Ghibli.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-14647f">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Table of contents
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Table of contents" >}}
 - [Configurando o ambiente](#Configurando_o_ambiente)
 - [Arquitetura, classes e endpoints do projeto](#Arquitetura,_classes_e_endpoints_do_projeto)
   - [Model](#Model)
@@ -46,14 +24,7 @@ Table of contents
   - [Obtendo os filmes mais recentes](#Obtendo_os_filmes_mais_recentes)
   - [Melhorando o código e testando (de novo) no Postman](#Melhorando_o_código_e_testando_de_novo_no_Postman)
 - [Conclusão](#Conclusão)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1526_10c873-a2">
 
@@ -71,7 +42,9 @@ Neste tutorial, vamos usar a <a href="https://ghibliapi.vercel.app/#section/Stud
 
 > <span style="text-decoration: underline;">Observação</span>: quando este artigo foi escrito, o endereço da API utilizada era *https://ghibliapi.herokuapp.com/*, atualmente fora do ar. Tudo indica que a mesma API foi transferida para *https://ghibliapi.vercel.app/*.
 
-## Configurando o ambiente
+![Ghibli characters](/wp-content/uploads/2023/10/ghibli.jpg.webp)
+
+## Configurando o ambiente {legacyAnchor="Configurando_o_ambiente"}
 
 Como usual, aqui também usaremos o <a href="https://start.spring.io/" target="_blank" rel="noreferrer noopener">Spring Initializr</a>, uma ferramenta que vai nos ajudar a agilizar o processo de configuração e estruturação das bases de nossa aplicação.
 
@@ -95,13 +68,13 @@ Feito isso, podemos começar a escrever o código da nossa aplicação.
 
 E como a ideia é deixar tudo o mais simples possível, vamos consumir uma API que não requer autenticação. Existem muitas APIs gratuitas divertidíssimas por aí. Como dito antes, aqui vamos brincar com a <a href="https://ghibliapi.vercel.app/#section/Studio-Ghibli-API" target="_blank" rel="noreferrer noopener nofollow">API do Studio Ghibli</a>.
 
-## Arquitetura, classes e endpoints do projeto
+## Arquitetura, classes e endpoints do projeto {legacyAnchor="Arquitetura,_classes_e_endpoints_do_projeto"}
 
 Neste projeto, vamos usar a arquitetura *Controller-Service-Model*. Ela é bastante útil quando vamos trabalhar com pequenas aplicações REST.
 
 Então, vamos começar com o nosso *Model*.
 
-### Model
+### Model {legacyAnchor="Model"}
 
 Como estamos brincando com o Studio Ghibli, os principais objetos da nossa aplicação serão os filmes. Assim, no *package* "model", podemos criar a classe **Film**. Por enquanto, teremos apenas três atributos: *title*, *original_title* e *original_title_romanised*. Devemos escrever exatamente assim, pois é assim que esses campos foram criados na API (para verificar isso, você pode acessar a <a href="https://ghibliapi.vercel.app/#tag/Films" target="_blank" rel="noreferrer noopener nofollow">documentação</a>).
 
@@ -118,7 +91,7 @@ Então, nossa classe **Film** ficará assim:
 
 Agora vamos para a camada *Service*.
 
-### Service
+### Service {legacyAnchor="Service"}
 
 Como sempre, primeiro vamos criar o *package* "service". Em seguida, criamos a classe **FilmService** dentro dele. A primeira coisa que devemos fazer após a criação da classe é escrever a anotação **@Service** do Spring.
 
@@ -135,7 +108,7 @@ Nossa classe **FilmService** ficará assim:
 <figcaption aria-hidden="true">Classe FilmService</figcaption>
 </figure>
 
-### Controller
+### Controller {legacyAnchor="Controller"}
 
 Por último, mas não menos importante, devemos escrever nossa classe **FilmController** no *package* "controller". Primeiro, marcamos a classe com as anotações **@RestController** e **@RequestMapping** do Spring. Em seguida, declaramos um objeto **FilmService** com a anotação **@Autowired**.
 
@@ -163,7 +136,7 @@ Vai ficar assim:
 
 Agora estamos prontos para testar as chamadas para a API com o <a href="https://soraitech.com/api-rest-com-java-e-spring-boot-parte-5/" target="_blank" rel="noreferrer noopener">Postman</a>.
 
-## Testando com o Postman
+## Testando com o Postman {legacyAnchor="Testando_com_o_Postman"}
 
 Depois de executar a aplicação Spring Boot, podemos ir ao Postman e fazer uma solicitação GET para *http://localhost:8080/*.
 
@@ -190,9 +163,9 @@ Com isso, conseguimos fazer o básico de como consumir uma API externa utilizand
 
 Agora podemos ir além e brincar um pouco.
 
-## Criando métodos para melhorar nossas pesquisas
+## Criando métodos para melhorar nossas pesquisas {legacyAnchor="Criando_métodos_para_melhorar_nossas_pesquisas"}
 
-### Pesquisando por título
+### Pesquisando por título {legacyAnchor="Pesquisar_por_título"}
 
 Uma forma de melhorar nossas consultas à API é, por exemplo, criando um método que encontre todos os filmes que contenham a palavra (ou parte da palavra) que você digitou.
 
@@ -212,7 +185,7 @@ Quando fazemos a requisição para o caminho *http://localhost:8080/title* pas
 <img src="/wp-content/uploads/2023/10/postman4.jpg" class="wp-image-1439" alt="Title in Postman" />
 </figure>
 
-### Adicionando mais atributos à classe Film
+### Adicionando mais atributos à classe Film {legacyAnchor="Adicionando_mais_atributos_à_classe_Film"}
 
 Para obter mais informações sobre os filmes, podemos adicionar à nossa classe **Film** mais atributos que correspondem aos campos JSON.
 
@@ -226,7 +199,7 @@ Só de adicionarmos os atributos e seus *getters* à nossa classe, eles já se
 <img src="/wp-content/uploads/2023/10/postman5-1024x565.jpg" class="wp-image-1441" alt="Return in Postman" />
 </figure>
 
-### Listando os diretores
+### Listando os diretores {legacyAnchor="Listando_os_diretores"}
 
 Também podemos obter uma lista com os nomes de todos os diretores que trabalharam nos filmes do Studio Ghibli. Uma maneira de fazer isso é criar um método como este na classe *service*:
 
@@ -234,7 +207,7 @@ Também podemos obter uma lista com os nomes de todos os diretores que trabalhar
 <img src="/wp-content/uploads/2023/10/methods3.jpg" class="wp-image-1442" alt="findDirectors method" />
 </figure>
 
-### Obtendo os filmes mais recentes
+### Obtendo os filmes mais recentes {legacyAnchor="Obtendo_os_filmes_mais_recentes"}
 
 Outra listagem interessante que podemos fazer é ordenar os filmes dos mais novos para os mais antigos. Para isso podemos criar dois métodos: um *private* apenas para ordenar a lista, e um *public* que vai pegar a lista e chamar o primeiro para ordená-la e retorná-la. Pode ser algo assim:
 
@@ -242,7 +215,7 @@ Outra listagem interessante que podemos fazer é ordenar os filmes dos mais novo
 <img src="/wp-content/uploads/2023/10/methods4.jpg" class="wp-image-1443" alt="findFilmsByNewest method" />
 </figure>
 
-### Melhorando o código e testando (de novo) no Postman
+### Melhorando o código e testando (de novo) no Postman {legacyAnchor="Melhorando_o_código_e_testando_de_novo_no_Postman"}
 
 Você pode ter notado que não estamos mais usando nosso template em cada um dos métodos. Como muitos dos nossos métodos usam o mesmo objeto, é melhor declará-lo apenas uma vez, no início da nossa classe:
 
@@ -268,7 +241,7 @@ E se fizermos requisições ao *endpoint* "newest", obteremos uma lista com todo
 <img src="/wp-content/uploads/2023/10/postman7-1024x576.jpg" class="wp-image-1448" alt="Newest in Postman" />
 </figure>
 
-## Conclusão
+## Conclusão {legacyAnchor="Conclusão"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/11/ghibli2.jpg" class="wp-image-1533" alt="Consumindo API com Java, Spring Boot e Gradle" />

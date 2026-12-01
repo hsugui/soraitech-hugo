@@ -2,6 +2,7 @@
 title: "API REST com Java e Spring Boot (Parte 1)"
 date: "2023-11-02T18:37:02Z"
 slug: "api-rest-com-java-e-spring-boot-parte-1"
+featureimage: "sorai-covers/2023/11/image-1-2.jpg"
 url: "/api-rest-com-java-e-spring-boot-parte-1/"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
@@ -9,30 +10,7 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 #### Um passo a passo para você aprender a fazer uma API REST com Java e Spring Boot do começo ao fim — Parte 1: Preparando o ambiente
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-43e511">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Ferramentas utilizadas em um RESTful Web Service](#Ferramentas_utilizadas_em_um_RESTful_Web_Service)
   - [REST](#REST)
   - [Spring](#Spring)
@@ -40,14 +18,7 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
   - [Spring Initializr](#Spring_Initializr)
   - [Spring Boot DevTools](#Spring_Boot_DevTools)
   - [Banco de Dados](#Banco_de_Dados)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1456_3d465c-ef">
 
@@ -61,7 +32,7 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 Nesta série de artigos criaremos um passo a passo, com certo grau de detalhamento, sobre como desenvolver uma API REST utilizando Java e Spring Boot. Nesta primeira parte, introduziremos uma parte teórica sobre REST e mostraremos quais ferramentas serão usadas.
 
-## Ferramentas utilizadas em um RESTful Web Service
+## Ferramentas utilizadas em um RESTful Web Service {legacyAnchor="Ferramentas_utilizadas_em_um_RESTful_Web_Service"}
 
 Existem diversas formas e um amplo leque de ferramentas para se construir uma API REST. Aqui, com a linguagem de programação Java, utilizaremos o conjunto bastante popular **Spring + Hibernate** e a IDE **IntelliJ**.
 
@@ -95,7 +66,7 @@ Quem já desenvolveu uma API “à mão”, utilizando *servlets*, tendo que co
 
 Mas os avanços não param aí. O projeto Spring conseguiu dar mais um passo adiante quando lançou o <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer noopener"><strong>Spring Boot</strong></a>, o qual proporcionou ainda mais produtividade e agilidade para os desenvolvedores.
 
-### Spring Boot
+### Spring Boot {legacyAnchor="Spring_Boot"}
 
 No dia a dia de uma empresa é evidente que velocidade, agilidade e produtividade são fundamentais. E o Spring Boot foi muito oportuno ao contribuir para uma produção mais fácil e eficiente. Com ele, foi possível aproveitar melhor o tempo, inclusive na questão de manutenção dos códigos. Por ser mais simples e necessitar de menos configurações, a chance de se escrever algo errado, passível de *bug*, diminuiu bastante em relação ao que se via anteriormente.
 
@@ -103,7 +74,7 @@ Com o Spring Boot, torna-se desnecessário o uso de um container de *servlets*�
 
 Novamente, a vantagem do Spring Boot em relação às tecnologias anteriores, é a maior produtividade, eficiência e agilidade, pois gasta-se muito menos tempo realizando configurações em diversas partes do projeto, dado que a estrutura do projeto a ser criado já vêm pré-configurada.
 
-### Spring Initializr
+### Spring Initializr {legacyAnchor="Spring_Initializr"}
 
 Como a economia de tempo é uma das coisas mais importantes no mundo empresarial, quanto mais automatizados os processos, melhor. É aqui que nos deparamos com o <a href="https://start.spring.io/" rel="noreferrer noopener" target="_blank"><strong>Spring Initializr</strong></a>, um gerador de projetos Spring Boot.
 
@@ -123,7 +94,7 @@ Conforme formos montando a API, a explicação de cada uma dessas dependências 
 
 A dependência <a href="https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-devtools-restart" target="_blank" rel="noreferrer noopener">Spring Boot DevTools</a>, que foi adicionada na criação do projeto, serve para reiniciar a aplicação automaticamente sempre que alterarmos algo no código e salvarmos. Com isso, ganhamos eficiência, pois não precisamos parar e iniciar manualmente o servidor a cada mudança realizada.
 
-### Banco de Dados
+### Banco de Dados {legacyAnchor="Banco_de_Dados"}
 
 Para o acesso a um banco de dados, utilizaremos a especificação JPA (Java Persistence API) por meio do <a href="https://spring.io/projects/spring-data-jpa" rel="noreferrer noopener" target="_blank">Spring Data JPA</a>, que adicionamos como dependência na criação do projeto. Por padrão, o Spring Boot utiliza o Hibernate como implementação da JPA, que é o <a href="https://pt.wikipedia.org/wiki/Mapeamento_objeto-relacional" rel="noreferrer noopener" target="_blank">ORM</a> mais comum no mercado.
 

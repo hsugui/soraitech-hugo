@@ -2,6 +2,7 @@
 title: "REST API with Java and Spring Boot"
 date: "2025-08-17T19:19:53Z"
 slug: "rest-api-with-java-and-spring-boot"
+featureimage: "sorai-covers/2025/08/java-spring-rest.jpg"
 url: "/rest-api-with-java-and-spring-boot/"
 categories: ["Articles", "English"]
 tags: ["api", "java", "rest", "spring"]
@@ -9,30 +10,7 @@ tags: ["api", "java", "rest", "spring"]
 
 [GitHub Check out the project](https://github.com/hsugui/rest-api-example)
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-9e1f1e">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Table of contents
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Table of contents" >}}
 - [Setting up the environment](#Setting_up_the_environment)
   - [Tools used in a RESTful Web Service](#ember1478)
     - [REST](#ember1481)
@@ -59,32 +37,25 @@ Table of contents
   - [PUT method](#ember1770)
   - [DELETE method](#ember1778)
 - [Testing with Postman](#Testing_with_Postman)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## Setting up the environment
+## Setting up the environment {legacyAnchor="Setting_up_the_environment"}
 
 In this series of articles, we are going to create a step-by-step guide, with some detail, on how to develop a REST API using Java and Spring Boot. In this first part, we will introduce a theoretical content about REST and show which tools will be used in this project.
 
-### Tools used in a RESTful Web Service
+### Tools used in a RESTful Web Service {legacyAnchor="ember1478"}
 
 There are several ways and a wide range of tools with which we can build a REST API. In our case, with the Java programming language, we will use the very popular set **Spring + Hibernate** and the **IntelliJ IDEA**.
 
 Firstly, it is worth to briefly explain what a “REST API” stands for and why this type of architecture is so useful.
 
-#### REST
+#### REST {legacyAnchor="ember1481"}
 
 “REST” is an acronym for *Representational State Transfer*. These words alone don’t mean anything, but the explanation is quite simple. REST is a set of software architecture principles that facilitates the transmission, between client and server, of the representation of the current state of a given resource within an application. This representation takes place through several data exchange formats between systems, and JSON is the most used of them.
 
 With REST, the same definitions as the HTTP protocol are used (such as the GET and POST verbs), so we are talking about a stateless type of communication. This type of communication establishes independent request-response connections. This means that the server does not retain information (the state) from previous requests, thus it does not work with sessions. Therefore, REST can provide us with great ease both in building and executing APIs.
 
-#### Spring
+#### Spring {legacyAnchor="ember1484"}
 
 Along with REST, the **Spring Framework** also has a lot to contribute to us when we are seeking practicality and agility in building, running, and maintaining applications.
 
@@ -102,7 +73,7 @@ Anyone who has developed an API before Spring, using servlets, having to configu
 
 But the advances do not stop there. The Spring project was able to take another step forward when they released [Spring Boot](https://spring.io/projects/spring-boot), which provided even more productivity and agility for developers.
 
-#### Spring Boot
+#### Spring Boot {legacyAnchor="ember1493"}
 
 In a daily routine of a company, agility and productivity are key. And Spring Boot was very pertinent in contributing to simpler and more efficient production. With it, it was possible to make better use of the time, including code maintenance. Its simplicity and fewer configurations requirements reduced a lot the chance of writing something wrong, subjected to bugs, compared to what was seen before.
 
@@ -110,7 +81,7 @@ With Spring Boot, the use of a servlet container in the application is not neces
 
 As previously stated, the advantage of Spring Boot over previous technologies is greater productivity, efficiency, and agility, as much less time is spent configuring different parts of the application, given that the structure of the project to be created is already predefined.
 
-#### Spring Initializr
+#### Spring Initializr {legacyAnchor="ember1497"}
 
 Since saving time is one of the most important things in the business world, the more automated the processes, the better. This is where we come across [Spring Initializr](https://start.spring.io/), a Spring Boot project generator.
 
@@ -130,11 +101,11 @@ In addition, we can see that in this API we will use **Spring Web**, **Spring Da
 
 As we build the API, the explanation of each of these dependencies will be provided.
 
-#### Spring Boot DevTools
+#### Spring Boot DevTools {legacyAnchor="ember1504"}
 
 The purpose of the [Spring Boot DevTools](https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-devtools-restart) dependency, which was added at the creation of the project, is to restart the application automatically whenever we change something in the code and save it. With this, we gain efficiency, as we don't need to manually stop and start the server after each change we made.
 
-#### Database
+#### Database {legacyAnchor="ember1506"}
 
 To have access to a database, we will use the JPA specification (Java Persistence API) through [Spring Data JPA](https://spring.io/projects/spring-data-jpa), which we added as a dependency when creating the project. By default, Spring Boot uses Hibernate as the implementation of JPA, which is the most common [ORM](https://pt.wikipedia.org/wiki/Mapeamento_objeto-relacional) on the market.
 
@@ -163,7 +134,7 @@ Having taken the first step in our REST API, we now need to write our classes, a
 
 </div>
 
-## Classes, Layers, and Endpoint
+## Classes, Layers, and Endpoint {legacyAnchor="Classes,_Layers,_and_Endpoint"}
 
 After importing the project that we created through Spring Initializr, we can see that a Java class is automatically created inside the main package of the project. This class is formed by the composition of the project’s name (in our case, “RestApi”) and the word “Application”.
 
@@ -214,11 +185,11 @@ You may have noticed that we didn’t write *getters*, *setters*, *equals* and *
 
 The purpose of this endpoint is the registration of users. For that we must use the POST method (in the context of REST and HTTP), so we can register the data in the base. To retrieve data, we must use the GET method. To update and to delete, we use the PUT and DELETE methods, respectively. For now, we will only handle GET and POST.
 
-### Creating the Users endpoint
+### Creating the Users endpoint {legacyAnchor="ember1622"}
 
 For the User to connect to the server, we need to create a controller. For that, we create the UserController class in the *com.example.rest.controller* package.
 
-#### **Controller**
+#### **Controller** {legacyAnchor="ember1624"}
 
 The controller is used to map the address that, when called, will return registered users (GET), or allow their insertion, updating or removal from our base (POST, PUT, DELETE).
 
@@ -238,7 +209,7 @@ The first one is used to indicate to Spring that the class is a controller that 
 
 The second annotation just tells Spring to where the class is mapped.
 
-#### Service
+#### Service {legacyAnchor="ember1631"}
 
 We can also see the userService attribute annotated with @Autowired. In this architecture that we are using, the service is the layer that will contain all our logic.
 
@@ -254,7 +225,7 @@ Our service will have the logic of [CRUD](https://www.sumologic.com/glossary/cru
 
 Here we use the @Service annotation to tell Spring that this class is a service. We also need to inject, through the @Autowired annotation, a userRepository.
 
-#### Repository
+#### Repository {legacyAnchor="ember1636"}
 
 The repository is an interface that inherits several ready-made methods, abstracted from another interface. This saves us the work of creating a bunch of methods for the CRUD operations that we will use in our project.
 
@@ -272,7 +243,7 @@ And that's all. When we declare a userRepository in our Service, practically all
 
 Now let's go back to the Controller and check the GET and POST methods.
 
-#### GET method
+#### GET method {legacyAnchor="ember1642"}
 
 The *list* and *findById* methods have the @GetMapping annotation, which indicates that these are the methods that will be called when we use GET on addresses mapped to “/users” and “users/{id}”, respectively. We can also observe that the methods, using the service, return objects of type UserDto. The @PathVariable annotation in the method that finds a user by id is used to tell Spring that its parameter is the same as the one passed in @GetMapping.
 
@@ -284,7 +255,7 @@ The *list* and *findById* methods have the @GetMapping annotation, which indicat
 
 </div>
 
-#### DTO
+#### DTO {legacyAnchor="ember1645"}
 
 But what is this UserDto? Well, it is known that it is not the best practice to return JPA entities (classes connected to the database) in the controller. Since our User class is one of these entities, it can contain sensitive and private data that must be kept away from the direct connection to the controller. Also, if we returned a User instead of a UserDto, all attributes of the User class would be serialized and returned in JSON, and we wouldn’t be able to choose the desired attributes — that is, we would lose flexibility.
 
@@ -312,7 +283,7 @@ To properly return UserDto objects in the Controller's methods, we need to use t
 
 </div>
 
-#### POST method
+#### POST method {legacyAnchor="ember1653"}
 
 Another method in the UserController class is the *register*, which receives the @PostMapping annotation and returns a UserDto.
 
@@ -336,17 +307,17 @@ We can see that the *register* method receives a parameter of type UserForm. The
 
 </div>
 
-#### Form
+#### Form {legacyAnchor="ember1659"}
 
 Like the UserDto class, the UserForm class contains User attributes and the @Data annotation from Lombok. Also, we can see annotations above the attributes. @JsonFormat, as we saw in UserDto, is used to specify the pattern for the passing of parameters in JSON. The other annotations are part of Bean Validation, which we added as a dependency on the project creation, through [Validation](https://www.baeldung.com/spring-boot-bean-validation).
 
-#### Bean Validation
+#### Bean Validation {legacyAnchor="ember1661"}
 
 Bean Validation is a Java specification that integrates with Spring. It allows our validations to be done through annotations, which saves us a lot of time and work. It means that we don't need to write code for every validation, with “ifs and elses” scattered throughout our classes.
 
 So, if we want to confirm that the attribute sent via POST is not null, we just use @NotNull. For empty attributes, we use @NotBlank. And we still have more specific annotations, such as @CPF and @Email, which verify the validity of the data that were passed. There are [many other annotations](https://www.baeldung.com/javax-validation) that can be utilized.
 
-#### Back to the Controller
+#### Back to the Controller {legacyAnchor="ember1664"}
 
 Continuing with the UserController's *register* method, we see that in front of the userForm parameter there are the annotations @RequestBody and @Valid. The latter is necessary for the Bean Validation to work. The first is necessary to tell Spring that, since it is a POST, the parameters must be obtained in the body of the request (and not in the URL, as in the GET method).
 
@@ -356,11 +327,11 @@ Another thing we can see in the *register* method is the @ResponseStatus annotat
 
 With it, we already have our classes, and the endpoint is almost ready to be tested. But, before that, we will see how our database will look when we run this application.
 
-## Database and Error Handling
+## Database and Error Handling {legacyAnchor="Database_and_Error_Handling"}
 
 Now, we will see what our database looks like after we run the program for the first time. Then we will simplify the JSON we get as a response when an error occurs.
 
-### MySQL
+### MySQL {legacyAnchor="ember1717"}
 
 Since we are using Hibernate, our tables and their respective columns are created automatically when we run the application.
 
@@ -376,7 +347,7 @@ As we can see, Spring makes things easier for us to the point where we do not ha
 
 In the way we built the application, the id is the **primary key** (which is auto incremented), and CPF and email are **unique keys**. Thus if we try to register a user with an email or a CPF that already exists in the database, an error will occur.
 
-### Simplifying JSON
+### Simplifying JSON {legacyAnchor="ember1722"}
 
 The next step is to simplify the JSON that Spring sends as a response in the case of errors. By default, we receive an extensive, barely readable JSON. To ameliorate how the response is presented, we can make the use of an “interceptor”.
 
@@ -420,13 +391,13 @@ This is how we get a simplified JSON when an exception occurs.
 
 In our REST API we still need to implement the methods for updating (PUT) and removing (DELETE) users, and then perform the request tests via **Postman**.
 
-## PUT and DELETE methods
+## PUT and DELETE methods {legacyAnchor="PUT_and_DELETE_methods"}
 
 To complete our CRUD methods, in this part we are going to implement the “**U**” (Update) and the “**D**” (Delete).
 
 Like we did with **C**reate and **R**ead methods, the implementation here is also quite simple. Since we have already explained what a DTO is and how the data transfer between the layers (controller, service and repository) happens, here we will focus on the creation of methods in Service and how they will be called in Controller.
 
-### PUT method
+### PUT method {legacyAnchor="ember1770"}
 
 In the UserService class, let's name our update method *updateById*, which will return a UserDto. It takes as parameters an UserUpdateForm and the id (of type Long). We need a new DTO, specific for the update, because our application will allow the user to modify only his name and email, but not his CPF or his date of birth.
 
@@ -460,7 +431,7 @@ Returning to the service class, we see that the first thing the *updateById* met
 
 Finally, in the Controller class, we just need to use the @PutMapping annotation above the method and pass the path as a parameter. This method, also called *updateById*, receives the same parameters that we saw in Service, but now with @RequestBody and @PathVariable annotations. Then we just need to return the UserDto that was created, using the userService.
 
-### DELETE method
+### DELETE method {legacyAnchor="ember1778"}
 
 Removing a user is quite simple. Since we will not be inserting information into the database, we do not need to create a new DTO. To delete a user based on their id, we just use the *existsById* method and then remove the object that has that id with the *deleteById* method. Both methods come ready-made from the Repository.
 
@@ -486,7 +457,7 @@ And we are done. After making these small adjustments, we now have completed our
 
 Of course, it would be possible to make many improvements to the code, make it cleaner and so on. But for our purposes here, this is already sufficient.
 
-## Testing with Postman
+## Testing with Postman {legacyAnchor="Testing_with_Postman"}
 
 Now, we will finally test the methods we created and see how our API works.
 

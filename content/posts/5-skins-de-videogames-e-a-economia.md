@@ -2,6 +2,7 @@
 title: "#5 – Skins de videogames e a economia"
 date: "2025-08-29T10:21:25Z"
 slug: "5-skins-de-videogames-e-a-economia"
+featureimage: "sorai-covers/2025/08/EP-5-CS-SKINS.jpg"
 url: "/5-skins-de-videogames-e-a-economia/"
 categories: ["Português", "T Wave Podcast"]
 tags: ["counter-strike", "csgo", "economia", "skins"]

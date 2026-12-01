@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{ $icons := dict
+    "GitHub" "icon_github.png"
+    "LinkedIn" "icon_linkedin_black.png"
+    "Medium" "icon_medium2.png"
+  }}
+  <div class="sorai-contact sorai-bleed">
+    <h1 class="sr-only">{{ .Title }}</h1>
+    <div class="sorai-contact-grid">
+      {{ range site.Menus.social }}
+        {{ $entry := . }}
+        {{ with index $icons .Name }}
+          <a class="sorai-contact-card" href="{{ $entry.URL }}">
+            <img class="nozoom" src="{{ printf "wp-content/uploads/2025/08/%s" . | relURL }}" width="512" height="512" alt="">
+            <span>{{ $entry.Name }}</span>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

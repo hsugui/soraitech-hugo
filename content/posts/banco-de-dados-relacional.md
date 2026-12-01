@@ -2,6 +2,7 @@
 title: "Banco de Dados Relacional"
 date: "2025-08-18T16:37:11Z"
 slug: "banco-de-dados-relacional"
+featureimage: "sorai-covers/2025/08/DB.png"
 url: "/banco-de-dados-relacional/"
 categories: ["Portfolio", "Português"]
 tags: ["banco de dados", "relational database", "sgbd", "sql"]
@@ -11,30 +12,7 @@ Este é o material teórico utilizado nas aulas de **Banco de Dados** que eu mi
 
 O objetivo do treinamento foi reforçar a compreensão dos fundamentos de **Banco de Dados Relacional** por meio de aprendizado prático e aplicado.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-506cf4">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [O que é um banco de dados relacional?](#O_que_é_um_banco_de_dados_relacional?)
   - [SGBD (Sistema de Gerenciamento de Banco de Dados)](#SGBD_Sistema_de_Gerenciamento_de_Banco_de_Dados)
 - [Modelagem](#Modelagem)
@@ -54,16 +32,9 @@ O objetivo do treinamento foi reforçar a compreensão dos fundamentos de **Banc
   - [Juntando tabelas (JOIN e UNION)](#Juntando_tabelas_JOIN_e_UNION)
     - [Tipos de JOIN](#Tipos_de_JOIN)
 - [Fontes](#Fontes)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## O que é um banco de dados relacional?
+## O que é um banco de dados relacional? {legacyAnchor="O_que_é_um_banco_de_dados_relacional?"}
 
 **Segundo a Oracle:**
 
@@ -72,7 +43,7 @@ O objetivo do treinamento foi reforçar a compreensão dos fundamentos de **Banc
 - Em um banco de dados relacional, cada linha na tabela é um registro com um ID exclusivo chamado *chave*.
 - As colunas da tabela contêm atributos dos dados e cada registro geralmente tem um valor para cada atributo, facilitando o estabelecimento das relações entre os pontos de dados.
 
-### SGBD (Sistema de Gerenciamento de Banco de Dados)
+### SGBD (Sistema de Gerenciamento de Banco de Dados) {legacyAnchor="SGBD_Sistema_de_Gerenciamento_de_Banco_de_Dados"}
 
 Um banco de dados é geralmente controlado por um **sistema de gerenciamento de banco de dados** (SGBD) – ou Data Base Management System (DBMS), em inglês.
 
@@ -83,13 +54,13 @@ Um SGBD serve como uma interface entre o banco de dados e seus usuários finais 
 <figcaption>Exemplos de SGBDs</figcaption>
 </figure>
 
-## Modelagem
+## Modelagem {legacyAnchor="Modelagem"}
 
 A modelagem de dados é o processo de criação de um modelo de dados para que os dados sejam armazenados em um banco de dados. Esse modelo de dados é uma **representação conceitual** de objetos de dados, associações entre diferentes objetos de dados e as regras.
 
 O modelo de dados é definido como um **modelo abstrato** que organiza a descrição dos dados, a semântica dos dados e as restrições de consistência dos dados. O modelo de dados enfatiza quais dados são necessários e como eles devem ser organizados, em vez de quais operações serão executadas nos dados.
 
-### Modelo Conceitual
+### Modelo Conceitual {legacyAnchor="Modelo_Conceitual"}
 
 Este modelo define **O QUE** o sistema contém. Este modelo geralmente é criado pelas partes interessadas (*stakeholders*) de negócios e pelos arquitetos de dados. O objetivo é organizar, delimitar e definir conceitos e regras de negócios.
 
@@ -97,7 +68,7 @@ Este modelo define **O QUE** o sistema contém. Este modelo geralmente é criado
 <img src="/wp-content/uploads/2025/08/image-11.png" class="wp-image-1963" />
 </figure>
 
-### Modelo Lógico
+### Modelo Lógico {legacyAnchor="Modelo_Lógico"}
 
 Este modelo define **COMO** o sistema deve ser implementado, independentemente do SGBD. Este modelo é normalmente criado por arquitetos de dados e analistas de negócios. O objetivo é desenvolver o mapa técnico de regras e estruturas de dados.
 
@@ -105,7 +76,7 @@ Este modelo define **COMO** o sistema deve ser implementado, independentemente d
 <img src="/wp-content/uploads/2025/08/image-12.png" class="wp-image-1964" />
 </figure>
 
-### Modelo Físico
+### Modelo Físico {legacyAnchor="Modelo_Físico"}
 
 Este modelo descreve **COMO** o sistema será implementado usando um **SGBD específico**. Este modelo normalmente é criado pelo DBA (administrador do banco de dados) e desenvolvedores. O objetivo é a implementação real do banco de dados.
 
@@ -113,9 +84,9 @@ Este modelo descreve **COMO** o sistema será implementado usando um **SGBD espe
 <img src="/wp-content/uploads/2025/08/image-13.png" class="wp-image-1965" />
 </figure>
 
-## Relacionamentos entre entidades e cardinalidade
+## Relacionamentos entre entidades e cardinalidade {legacyAnchor="Relacionamentos_entre_entidades_e_cardinalidade"}
 
-### Relacionamento 1:1 (One-to-One)
+### Relacionamento 1:1 (One-to-One) {legacyAnchor="Relacionamento_1:1_One-to-One"}
 
 No relacionamento Um-para-Um, **um registro da primeira tabela será vinculado a zero ou a um registro de outra tabela**.
 
@@ -129,7 +100,7 @@ Assim, cada funcionário terá zero ou um registro na tabela *EmployeeDetails*.
 
 A coluna `EmployeeID `é a **chave primária** (*Employee*) e **chave primária e estrangeira** (*EmployeeDetails*). **Isso forma uma relação zero (pois é opcional) ou um-para-um**.
 
-### Relacionamentos 1:n (One to Many) e n:1 (Many to One)
+### Relacionamentos 1:n (One to Many) e n:1 (Many to One) {legacyAnchor="Relacionamentos_1:n_One_to_Many_e_n:1_Many_to_One"}
 
 Um-para-Muitos é o relacionamento mais comum usado entre tabelas. **Um único registro de uma tabela pode ser vinculado a zero ou mais linhas em outra tabela**.
 
@@ -143,7 +114,7 @@ Cada funcionário terá um registro na tabela *Employee*. Cada funcionário pode
 
 As tabelas *Employee* e *Address* são vinculadas pela coluna de chave `EmployeeID`. É uma chave estrangeira na tabela de endereços vinculada à chave primária `EmployeeID `na tabela de funcionários. Assim, um registro da tabela *Employee* pode apontar para vários registros na tabela *Address*. **Esse é um relacionamento de um para muitos**.
 
-### Relacionamento n:n (Many to Many)
+### Relacionamento n:n (Many to Many) {legacyAnchor="Relacionamento_n:n_Many_to_Many"}
 
 O relacionamento Muitos-para-Muitos permite relacionar **cada linha em uma tabela a muitas linhas em outra tabela e vice-versa**.
 
@@ -161,7 +132,7 @@ No exemplo, *EmployeeSkill* é a tabela de junção que contém as colunas de ch
 
 Individualmente, *Employee* e *EmployeeSkill* têm uma relação um-para-muitos e as tabelas *SkillDescription* e *EmployeeSkill* têm uma relação um-para-muitos. Mas, eles formam uma relação muitos-para-muitos usando uma tabela intermediária *EmployeeSkill*.
 
-## Restrições e tipos de chaves (Key Constraints)
+## Restrições e tipos de chaves (Key Constraints) {legacyAnchor="Restrições_e_tipos_de_chaves_Key_Constraints"}
 
 - **PK**: chave primária (Primary Key):
   - Uma chave primária é usada para garantir que os dados na coluna específica sejam exclusivos. É uma coluna que não pode ter valores NULL. Seus valores podem ser gerados automaticamente de acordo com uma sequência definida.
@@ -172,7 +143,7 @@ Individualmente, *Employee* e *EmployeeSkill* têm uma relação um-para-muitos 
 - **UK**: chave única (Unique Key)
   - Uma chave única é uma coluna que identifica de forma exclusiva um registro em uma tabela. UK aceita NULL.
 
-## Tipos de dados
+## Tipos de dados {legacyAnchor="Tipos_de_dados"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2025/08/image-17.jpg" class="wp-image-1971" />
@@ -180,7 +151,7 @@ Individualmente, *Employee* e *EmployeeSkill* têm uma relação um-para-muitos 
 
 Os nomes podem mudar, dependendo do SGBD utilizado.
 
-## SQL (Structured Query Language)
+## SQL (Structured Query Language) {legacyAnchor="SQL_Structured_Query_Language"}
 
 SQL é uma linguagem projetada para a recuperação e o gerenciamento de dados em um banco de dados relacional. A SQL compreende alguns subconjuntos de comandos:
 
@@ -191,7 +162,7 @@ SQL é uma linguagem projetada para a recuperação e o gerenciamento de dados e
 - **DQL** (Data Query Language): **consulta de dados**
   - consultar registros em uma ou mais tabelas (SELECT)
 
-### Cláusulas
+### Cláusulas {legacyAnchor="Cláusulas"}
 
 As cláusulas são condições de modificação utilizadas para definir os dados que deseja selecionar ou modificar em uma consulta:
 
@@ -203,7 +174,7 @@ As cláusulas são condições de modificação utilizadas para definir os dados
 - **DISTINCT** – Utilizada para selecionar dados sem repetição.
 - **UNION** – Combina os resultados de duas consultas SQL em uma única tabela para todas as linhas correspondentes.
 
-### Operadores
+### Operadores {legacyAnchor="Operadores"}
 
 - **AND** – E lógico. Avalia as condições e devolve um valor verdadeiro caso ambos sejam corretos.
 - **OR** – OU lógico. Avalia as condições e devolve um valor verdadeiro se algum for correto.
@@ -243,7 +214,7 @@ As cláusulas são condições de modificação utilizadas para definir os dados
 </table>
 </figure>
 
-### Funções
+### Funções {legacyAnchor="Funções"}
 
 As funções mais comuns são:
 
@@ -256,7 +227,7 @@ As funções mais comuns são:
 
 Todas as funções listadas por categoria: <a href="https://www.techonthenet.com/oracle/functions/index.php" target="_blank" rel="noreferrer noopener">Oracle Functions</a>.
 
-### Juntando tabelas (JOIN e UNION)
+### Juntando tabelas (JOIN e UNION) {legacyAnchor="Juntando_tabelas_JOIN_e_UNION"}
 
 <figure class="wp-block-table aligncenter is-style-stripes">
 <table class="has-theme-palette-7-background-color has-background has-border-color has-theme-palette-2-border-color has-fixed-layout" style="border-width:1px">
@@ -291,13 +262,13 @@ Todas as funções listadas por categoria: <a href="https://www.techonthenet.com
 </table>
 </figure>
 
-#### Tipos de JOIN
+#### Tipos de JOIN {legacyAnchor="Tipos_de_JOIN"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2025/08/image-17-1.jpg" class="wp-image-1974" />
 </figure>
 
-## Fontes
+## Fontes {legacyAnchor="Fontes"}
 
 - <a href="https://www.oracle.com/br/database/what-is-a-relational-database/" target="_blank" rel="noreferrer noopener">Oracle (O que é um Banco de Dados Relacional?)</a>
 - <a href="https://www.oracle.com/br/database/what-is-database/" target="_blank" rel="noreferrer noopener">Oracle (O que é um banco de dados?)</a>

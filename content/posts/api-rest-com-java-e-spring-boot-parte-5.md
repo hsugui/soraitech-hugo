@@ -2,6 +2,7 @@
 title: "API REST com Java e Spring Boot (Parte 5)"
 date: "2023-11-02T18:57:22Z"
 slug: "api-rest-com-java-e-spring-boot-parte-5"
+featureimage: "sorai-covers/2023/11/p5.png"
 url: "/api-rest-com-java-e-spring-boot-parte-5/"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
@@ -9,39 +10,9 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 #### Um passo a passo para você aprender a fazer uma API REST com Java e Spring Boot do começo ao fim — Parte 5: Testando no Postman
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-298220">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Postman](#Postman)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1495_4017da-68">
 
@@ -57,9 +28,11 @@ Esta é a parte 5 da série ***API REST com Java e Spring Boot***. Se você che
 
 Nesta parte, finalmente realizaremos os testes dos métodos que criamos e veremos se nossa API funciona mesmo.
 
+![API REST com Java e Spring Boot](/wp-content/uploads/2023/11/p5.png)
+
 Caso tivéssemos criado uma aplicação que tivesse somente métodos GET, seria possível testá-la diretamente na barra do navegador. Entretanto, como nossa API lida com **cadastros** e **atualizações**, isto é, os métodos POST e PUT, faz-se necessário o uso de alguma ferramenta para nos auxiliar nos testes. E é para isso que serve o <a href="https://www.postman.com/" rel="noreferrer noopener" target="_blank">Postman</a>.
 
-## Postman
+## Postman {legacyAnchor="Postman"}
 
 Primeiramente, testaremos o cadastro de usuários. Para isso, no Postman devemos selecionar o método POST, digitar o endereço da aplicação (“http://localhost:8080/users”) e selecionar Body -\> raw -\> JSON. Feito isso, é só escrever em JSON no corpo da requisição os atributos e os valores que desejamos cadastrar.
 

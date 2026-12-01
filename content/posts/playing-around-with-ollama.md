@@ -2,6 +2,7 @@
 title: "Playing around with Ollama"
 date: "2025-08-29T11:59:36Z"
 slug: "playing-around-with-ollama"
+featureimage: "sorai-covers/2025/08/ollama_openai-1024x864.jpg"
 url: "/playing-around-with-ollama/"
 categories: ["Articles", "English"]
 tags: ["ai", "artificial intelligence", "llm", "ollama"]

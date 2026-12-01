@@ -1,0 +1,14 @@
+{{ range .Site.Menus.main }}
+  {{ if .HasChildren }}
+    <details class="sorai-dropdown">
+      <summary>{{ .Name }}</summary>
+      <ul>
+        {{ range .Children }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </details>
+  {{ else }}
+    <a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+  {{ end }}
+{{ end }}

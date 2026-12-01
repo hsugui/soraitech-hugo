@@ -2,6 +2,7 @@
 title: "7 principais erros de iniciantes em programação"
 date: "2023-06-25T21:13:28Z"
 slug: "7-principais-erros-de-iniciantes-em-programacao"
+featureimage: "sorai-covers/2023/06/Code-1024x682.jpg"
 url: "/7-principais-erros-de-iniciantes-em-programacao/"
 categories: ["Articles"]
 tags: ["erros", "iniciantes", "programacao"]
@@ -9,30 +10,7 @@ tags: ["erros", "iniciantes", "programacao"]
 
 Você já parou para pensar quais seriam os principais erros de iniciantes em programação? Se você está dando os primeiros passos no mundo do desenvolvimento de software, é natural cometer alguns equívocos ao longo do caminho. A jornada de aprendizado pode ser desafiadora, mas é através dos erros que realmente crescemos. Neste post, vamos explorar os 7 erros mais comuns que todo iniciante em programação tende a enfrentar, oferecendo alguns insights para ajudar você a evitá-los e progredir mais rapidamente em sua jornada como programador.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-f6c8b2">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Erro 1: Ignorar os fundamentos básicos](#Erro_:_Ignorar_os_fundamentos_básicos)
 - [Erro 2: Não praticar de forma consistente](#Erro_:_Falta_de_prática_consistente)
 - [Erro 3: Não buscar ajuda e colaboração](#Erro_:_Não_buscar_ajuda_e_colaboração)
@@ -42,20 +20,13 @@ Você já parou para pensar quais seriam os principais erros de iniciantes em pr
 - [Erro 7: Não ler documentações e recursos adicionais](#Erro_:_Não_ler_documentações_e_recursos_adicionais)
 - [Não desista diante das dificuldades!](#Não_desista_diante_das_dificuldades)
 - [Conclusão](#Conclusão)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 ## Quais são os principais erros de iniciantes em programação?
 
 Neste post, vamos abordar os erros mais frequentes cometidos por iniciantes em programação e fornecer dicas práticas para superá-los. Você aprenderá como evitar armadilhas comuns que podem prejudicar seu desenvolvimento, ganhando confiança e conhecimento ao longo do caminho.
 
-### Erro 1: Ignorar os fundamentos básicos
+### Erro 1: Ignorar os fundamentos básicos {legacyAnchor="Erro_:_Ignorar_os_fundamentos_básicos"}
 
 <figure class="wp-block-image aligncenter size-large">
 <img src="/wp-content/uploads/2023/06/programming-1873854_1280-1024x563.png" class="wp-image-803" alt="Programming" />
@@ -71,7 +42,7 @@ Portanto, reserve um tempo para estudar e praticar os fundamentos da programaç�
 
 Recomendamos o livro <a href="https://amzn.to/3QCUi83" target="_blank" rel="noreferrer noopener nofollow sponsored">Entendendo Algoritmos: Um guia ilustrado para programadores e outros curiosos</a> para quem deseja construir uma boa base conhecendo os principais algoritmos usados na programação.
 
-### Erro 2: Não praticar de forma consistente
+### Erro 2: Não praticar de forma consistente {legacyAnchor="Erro_:_Falta_de_prática_consistente"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Praticando.jpg" class="wp-image-1163" alt="Praticando" />
@@ -91,7 +62,7 @@ Portanto, evite o erro de negligenciar a prática consistente. Comprometa-se com
 
 Para ajudar na organização e fazer um cronograma de estudos, recomendamos as ferramentas <a href="https://guibarbosa.com.br/blog/trello-ou-notion/" target="_blank" rel="noreferrer noopener">Notion e Trello</a>.
 
-### Erro 3: Não buscar ajuda e colaboração
+### Erro 3: Não buscar ajuda e colaboração {legacyAnchor="Erro_:_Não_buscar_ajuda_e_colaboração"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Ajuda.jpg" class="wp-image-1164" alt="Ajuda" />
@@ -111,7 +82,7 @@ Portanto, não cometa o erro de tentar resolver tudo sozinho. Esteja aberto para
 
 Para tirar suas dúvidas e interagir com outros programadores, recomendamos o <a href="https://stackoverflow.com/questions" target="_blank" rel="noreferrer noopener">Stack Overflow</a> (para quem sabe inglês) e o <a href="https://www.guj.com.br/" target="_blank" rel="noreferrer noopener">GUJ</a>.
 
-### Erro 4: Não comentar o código adequadamente
+### Erro 4: Não comentar o código adequadamente {legacyAnchor="Erro_:_Não_comentar_o_código_adequadamente"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Coding.jpg" class="wp-image-1165" alt="Código" />
@@ -129,7 +100,7 @@ Não subestime o poder dos comentários em tornar o código mais compreensível 
 
 Relacionado a esse assunto, recomendamos o livro <a href="https://amzn.to/3OUs2g4" target="_blank" rel="noreferrer noopener nofollow sponsored">Código limpo: Habilidades práticas do Agile Software</a>.
 
-### Erro 5: Não testar o código
+### Erro 5: Não testar o código {legacyAnchor="Erro_:_Não_testar_e_depurar_o_código"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Teste.jpg" class="wp-image-1166" alt="Teste" />
@@ -147,7 +118,7 @@ Ao reconhecer a importância dos testes, você estará construindo uma base sól
 
 Veja mais sobre testes <a href="https://www.devmedia.com.br/e-ai-como-voce-testa-seus-codigos/39478" target="_blank" rel="noreferrer noopener">neste post do DevMedia</a>.
 
-### Erro 6: Ficar preso na zona de conforto
+### Erro 6: Ficar preso na zona de conforto {legacyAnchor="Erro_:_Ficar_preso_na_zona_de_conforto"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Conforto-cachorro.jpg" class="wp-image-1167" alt="Conforto " />
@@ -161,7 +132,7 @@ Além disso, ao limitar-se a um conjunto restrito de tecnologias, você pode per
 
 Lembre-se de que o aprendizado contínuo é essencial na área de programação. Por isso é essencial sair da zona de conforto e buscar constantemente novos desafios e oportunidades de aprendizado. Explore diferentes linguagens de programação, experimente novos frameworks e esteja aberto a aprender novas abordagens e metodologias. Isso não apenas ampliará seu conjunto de habilidades, mas também o tornará um programador mais versátil e adaptável, portanto um profissional mais relevante e destacado.
 
-### Erro 7: Não ler documentações e recursos adicionais
+### Erro 7: Não ler documentações e recursos adicionais {legacyAnchor="Erro_:_Não_ler_documentações_e_recursos_adicionais"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Documento.jpg" class="wp-image-1168" alt="Documento" />
@@ -177,7 +148,7 @@ Além das documentações oficiais, existem também diversos recursos adicionais
 
 Portanto, é fundamental dedicar um tempo para ler as documentações e explorar os recursos adicionais relacionados às tecnologias com as quais você está trabalhando. Essa prática permitirá que você adquira um conhecimento mais sólido e abrangente, possibilitando que você aproveite todo o potencial das ferramentas que está utilizando.
 
-### Não desista diante das dificuldades!
+### Não desista diante das dificuldades! {legacyAnchor="Não_desista_diante_das_dificuldades"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2023/06/Nao-desista.jpg" class="wp-image-1170" alt="Não desista" />
@@ -193,7 +164,7 @@ As dificuldades fazem parte do processo de aprendizado e são oportunidades para
 
 Portanto, não cometa o erro de desistir diante das dificuldades. Encare-as como oportunidades de crescimento e desenvolvimento. Com dedicação e perseverança, você será capaz de superar os obstáculos e se tornar um programador mais habilidoso e confiante em suas capacidades!
 
-### Conclusão
+### Conclusão {legacyAnchor="Conclusão"}
 
 <figure class="wp-block-image aligncenter size-large">
 <img src="/wp-content/uploads/2023/06/Code-1024x682.jpg" class="wp-image-1162" alt="Erros de iniciantes em programação" />

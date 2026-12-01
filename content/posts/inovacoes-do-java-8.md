@@ -2,6 +2,7 @@
 title: "Inovações do Java 8"
 date: "2025-08-18T12:50:08Z"
 slug: "inovacoes-do-java-8"
+featureimage: "sorai-covers/2025/08/Java8-1.png"
 url: "/inovacoes-do-java-8/"
 categories: ["Portfolio", "Português"]
 tags: ["java", "java8", "oop"]
@@ -13,30 +14,7 @@ O objetivo do treinamento foi reforçar a compreensão dos fundamentos de Java 8
 
 Você pode encontrar a parte prática (código e exercícios) no post <a href="https://soraitech.com/java-8-innovations/" target="_blank" rel="noreferrer noopener">Java 8 Innovations</a>.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-de468d">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Java 8: um marco na história do Java](#Java_8:_um_marco_na_história_do_Java)
   - [O que mudou?](#O_que_mudou?)
   - [Por que mudou?](#Por_que_mudou?)
@@ -48,35 +26,28 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
   - [Streams](#Streams)
   - [Optional](#Optional)
   - [Date & Time](#Date_amp;_Time)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## Java 8: um marco na história do Java
+## Java 8: um marco na história do Java {legacyAnchor="Java_8:_um_marco_na_história_do_Java"}
 
 O Java 8 é considerado um marco histórico na linguagem Java, talvez o maior desde o lançamento original.
 
 Ele revolucionou a forma como se programa em Java, tanto no estilo de código quanto na performance e no ecossistema.
 
-### O que mudou?
+### O que mudou? {legacyAnchor="O_que_mudou?"}
 
 - Lançado em março de 2014.
 - Introdução do paradigma funcional (programação funcional):
   - Java não é uma linguagem funcional, mas passou a utilizar alguns de seus recursos.
 - Incrementos em APIs internas, novas APIs, bibliotecas, mudança na JVM (compilador).
 
-### Por que mudou?
+### Por que mudou? {legacyAnchor="Por_que_mudou?"}
 
 - Java é uma linguagem mais antiga.
 - Era bastante popular, mas perdeu popularidade com surgimento de novas linguagens.
 - Introduziram novos recursos para fazer a linguagem voltar a ganhar popularidade.
 
-### Programação funcional
+### Programação funcional {legacyAnchor="Programação_funcional"}
 
 - É o processo de construir software através de composição de funções puras, evitando compartilhamento de estados, dados mutáveis e efeitos colaterais.
 - Proporciona mais dinamismo.
@@ -84,7 +55,7 @@ Ele revolucionou a forma como se programa em Java, tanto no estilo de código qu
 - Proporciona ganho de performance.
 - Exemplos de uso: iterar, filtrar e alterar dados em apenas uma linha, e ainda conseguir atribuir isso a uma variável, por meio de **expressões lambda**.
 
-## Principais adições
+## Principais adições {legacyAnchor="Principais_adições"}
 
 <div class="wp-block-kadence-column kadence-column1935_0023b2-e7">
 
@@ -136,7 +107,7 @@ Date & Time
 
 </div>
 
-### Lambdas
+### Lambdas {legacyAnchor="Lambdas"}
 
 - Diminuem a quantidade de código
 - São usados em classes anônimas
@@ -162,7 +133,7 @@ Runnable r = () -> System.out.println("Rodando!");
 r.run();
 ```
 
-### Method reference
+### Method reference {legacyAnchor="Method_reference"}
 
 - Acessa um método que já existe dentro da classe
 - Sintaxe enxuta, com double colon
@@ -185,7 +156,7 @@ List<String> list = Arrays.asList("Ana", "Bruno", "Carlos");
 list.forEach(System.out::println);
 ```
 
-### Functional interfaces
+### Functional interfaces {legacyAnchor="Functional_interfaces"}
 
 - Interface que contém somente um método que seja abstrato
 - SAM (Single Abstract Method)
@@ -215,7 +186,7 @@ Predicate<String> startsWithA = s -> s.startsWith("A");
 System.out.println(startsWithA.test("Apple"));
 ```
 
-### Streams
+### Streams {legacyAnchor="Streams"}
 
 - Fluxo de dados
 - Operações intermediárias
@@ -247,7 +218,7 @@ List<String> filtered = names.stream()
 System.out.println(filtered);
 ```
 
-### Optional
+### Optional {legacyAnchor="Optional"}
 
 - Lida com valores que podem ser null
 
@@ -275,7 +246,7 @@ name.map(String::toUpperCase)
     );
 ```
 
-### Date & Time
+### Date & Time {legacyAnchor="Date_amp;_Time"}
 
 - Facilitou muito o trabalho com datas e com tempo
 - Tem muitos métodos estáticos dentro das classes da API

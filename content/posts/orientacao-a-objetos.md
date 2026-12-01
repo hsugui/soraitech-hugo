@@ -2,6 +2,7 @@
 title: "Orientação a Objetos"
 date: "2025-08-17T22:00:43Z"
 slug: "orientacao-a-objetos"
+featureimage: "sorai-covers/2025/08/OrientacaoObjetos.png"
 url: "/orientacao-a-objetos/"
 categories: ["Portfolio", "Português"]
 tags: ["java", "oop"]
@@ -13,30 +14,7 @@ O objetivo do treinamento foi reforçar a compreensão dos fundamentos de Java e
 
 Você pode encontrar a parte prática (código e exercícios) no post <a href="https://soraitech.com/java-object-oriented-programming/" target="_blank" rel="noreferrer noopener">Java &amp; Object-Oriented Programming</a>.
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-9b4be8">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [Programação Estruturada (PE)](#Programação_Estruturada_PE)
 - [Programação Orientada a Objetos (POO)](#Programação_Orientada_a_Objetos_POO)
   - [Classes](#Classes)
@@ -66,16 +44,9 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
 - [Casting (conversão de tipo)](#Casting_conversão_de_tipo)
 - [Wrapper Classes](#Wrapper_Classes)
 - [Fontes](#Fontes)
+{{< /imported-toc >}}
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-## Programação Estruturada (PE)
+## Programação Estruturada (PE) {legacyAnchor="Programação_Estruturada_PE"}
 
 - Na PE, um programa é composto por três tipos básicos de estruturas:
   - <span style="text-decoration: underline;">sequências</span>: são os comandos a serem executados;
@@ -84,7 +55,7 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
 - Na PE, um programa é tipicamente escrito em uma única rotina (ou função) podendo, é claro, ser quebrado em sub-rotinas. Mas o fluxo do programa continua o mesmo.
 - Além disso, o acesso às variáveis não possui muitas restrições na programação estruturada.
 
-## Programação Orientada a Objetos (POO)
+## Programação Orientada a Objetos (POO) {legacyAnchor="Programação_Orientada_a_Objetos_POO"}
 
 - Alternativa à programação estruturada.
 - Aproximar o manuseio das estruturas de um programa ao manuseio das coisas do mundo real, daí o nome "**objeto**" como algo genérico, que pode representar qualquer coisa tangível.
@@ -99,7 +70,7 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
   - **objetos**
   - **construtores**
 
-### Classes
+### Classes {legacyAnchor="Classes"}
 
 - Molde, estrutura básica do Java.
 - Ela contém as instruções para a criação de Objetos.
@@ -112,14 +83,14 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
   - toda classe Java possui a forma:
     - `public class NomeDaClasse{}`
 
-### Atributos
+### Atributos {legacyAnchor="Atributos"}
 
 - São as características da classe, propriedades da classe.
 - Podemos entendê-los, mas não os tratar como variáveis.
 - Também podemos dizer que os atributos são os estados da classe.
 - Atributos são nomeados com letras minúsculas, sem caracteres especiais e sem acentos.
 
-### Métodos
+### Métodos {legacyAnchor="Métodos"}
 
 - Podemos entender os métodos como as ações que a classe disponibiliza para que sejam executadas pelos objetos.
 - Podemos dizer que os métodos são os comportamentos da classe.
@@ -129,7 +100,7 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
   - parâmetros, argumentos de entrada (opcional);
   - retorno (opcional) – depende do tipo de retorno.
 
-### Objeto
+### Objeto {legacyAnchor="Objeto"}
 
 - Classes não realizam ações.
 - Classes não criam Objetos (programas criam objetos).
@@ -139,7 +110,7 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
   - **ClasseX nomeDoObjeto;**
   - **nomeDoObjeto = new ClasseX();**
 
-### Construtores
+### Construtores {legacyAnchor="Construtores"}
 
 - Permitem a instanciação dos objetos da classe.
 - Toda classe possui um construtor padrão implícito.
@@ -151,7 +122,7 @@ Você pode encontrar a parte prática (código e exercícios) no post <a href="h
 - Para acessar os atributos da classe em um construtor, utiliza-se a instrução **this**.
 - **this** refere-se sempre à classe atual.
 
-## Os 4 pilares da OO
+## Os 4 pilares da OO {legacyAnchor="Os_4_pilares_da_OO"}
 
 <div class="wp-block-kadence-column kadence-column1878_a68141-f8">
 
@@ -193,7 +164,7 @@ Abstração
 
 </div>
 
-### Encapsulamento
+### Encapsulamento {legacyAnchor="Encapsulamento"}
 
 Em programação, encapsulamento é “**esconder a implementação**”, simplificando a interação entre objetos.
 
@@ -215,7 +186,7 @@ O encapsulamento:
 - Métodos *getter* retornam o campo.
 - Os métodos *setter* nos permitem alterar o valor do campo.
 
-### Herança
+### Herança {legacyAnchor="Herança"}
 
 Em programação, a herança é um relacionamento especial entre duas classes: **podemos criar uma classe baseada em outra**.
 
@@ -234,7 +205,7 @@ Simplesmente declaramos uma determinada classe como mãe de nossa nova classe. T
 - A herança multinível é permitida em Java (uma classe filha também pode ter sua própria classe filha).
 - Heranças múltiplas não são permitidas em Java (uma classe não pode estender mais de uma classe).
 
-### Polimorfismo
+### Polimorfismo {legacyAnchor="Polimorfismo"}
 
 Em programação, polimorfismo (“muitas formas”) é um conceito que descreve a situação na qual **diferentes implementações** estão escondidas atrás da **mesma coisa**.
 
@@ -256,7 +227,7 @@ No polimorfismo:
 - **Overload** (*sobrecarga de métodos*) é um exemplo de polimorfismo estático em Java.
 - **Override** (*sobrescrita de métodos*) é um exemplo de polimorfismo dinâmico em Java.
 
-### Abstração
+### Abstração {legacyAnchor="Abstração"}
 
 Serve para dividir algo grande e monolítico em várias partes pequenas.
 
@@ -271,7 +242,7 @@ A palavra reservada ***abstract*** é um modificador usado para classes e métod
 - **Classe abstrata**: é uma classe restrita que não pode ser usada para criar objetos (para acessá-la, ela deve ser herdada de outra classe).
 - **Método abstrato**: só pode ser usado em uma classe abstrata e não possui corpo. O corpo é fornecido pela subclasse.
 
-## Modificadores de acesso
+## Modificadores de acesso {legacyAnchor="Modificadores_de_acesso"}
 
 - Os modificadores de acesso em Java especificam a acessibilidade ou escopo de um campo, método, construtor ou classe.
 - Podemos alterar o nível de acesso de campos, construtores, métodos e classes aplicando o modificador de acesso nele.
@@ -289,14 +260,14 @@ A palavra reservada ***abstract*** é um modificador usado para classes e métod
 >
 > **public**: O nível de acesso de um modificador “**público**” está em <span style="text-decoration: underline;">todos os lugares</span>. Ele pode ser acessado de dentro da classe, fora da classe, dentro do pacote e fora do pacote.
 
-## Palavra reservada *static*
+## Palavra reservada *static* {legacyAnchor="Palavra_reservada_static"}
 
 - A palavra reservada *static* em Java é usada principalmente para gerenciamento de memória.
 - Podemos aplicar o *static* a **variáveis**, **métodos**, **blocos** e **classes aninhadas**.
 - O que for modificado com a palavra *static* passará a ser uma **instância da Classe**, **não do Objeto**.
 - Atributos e métodos estáticos de um Objeto são **compartilhados entre as instâncias**.
 
-### Variável *static*
+### Variável *static* {legacyAnchor="Variável_static"}
 
 Uma variável estática pode ser usada para se referir a uma propriedade comum a **todos os objetos** (ou seja, ela não é única para cada objeto).
 
@@ -304,7 +275,7 @@ Exemplo, o nome da empresa dos funcionários, o nome da faculdade dos alunos etc
 
 Uma variável estática ocupa memória apenas uma vez no tempo de carregamento da classe.
 
-### Método *static*
+### Método *static* {legacyAnchor="Método_static"}
 
 Um método estático pertence à classe e não ao objeto de uma classe.
 
@@ -312,7 +283,7 @@ Um método estático pode ser invocado sem a necessidade de criar uma instância
 
 Um método estático pode acessar dados estáticos e pode alterar seus valores.
 
-## Palavra reservada *final*
+## Palavra reservada *final* {legacyAnchor="Palavra_reservada_final"}
 
 A palavra reservada *final* é usada para impedir que uma classe, um método ou uma variável sejam modificados.
 
@@ -320,7 +291,7 @@ A palavra reservada *final* é usada para impedir que uma classe, um método ou 
 - **Método *final*:** não pode ser sobrescrito.
 - **Variável *final*:** o valor não pode mudar.
 
-## Enums (dados enumerados)
+## Enums (dados enumerados) {legacyAnchor="Enums_dados_enumerados"}
 
 - O Enum em Java é um tipo de dado que contém um conjunto fixo de constantes.
 - Por serem constantes, escrevemos em letras maiúsculas.
@@ -343,19 +314,19 @@ Os enums:
 <img src="/wp-content/uploads/2025/08/image-1.jpg" class="wp-image-1882" />
 </figure>
 
-## Precedência de operadores
+## Precedência de operadores {legacyAnchor="Precedência_de_operadores"}
 
 - A precedência do operadores se estabelece quando duas expressões são vinculadas.
 - Em uma expressão, ele determina o agrupamento de operadores com os valores e determina como essa expressão será avaliada.
 - Ao resolver uma expressão, deve-se atentar para duas coisas. A primeira é uma **precedência** e a segunda é a **associatividade**.
 
-### Precedência
+### Precedência {legacyAnchor="Precedência"}
 
 - A precedência é a **prioridade** para agrupar diferentes tipos de operadores com seus operandos.
 - Só importa se uma expressão tiver **mais de um operador** com precedência maior ou menor.
 - Os operadores com maior precedência são avaliados primeiro. Se quisermos avaliar primeiro os operadores de menor precedência, devemos **agrupar os operandos usando parênteses** e depois avaliar.
 
-### Associatividade
+### Associatividade {legacyAnchor="Associatividade"}
 
 - Devemos seguir a associatividade se uma expressão tiver mais de dois operadores de **mesma precedência**.
 - Nesse caso, uma expressão pode ser resolvida da esquerda para a direita ou da direita para a esquerda, **dependendo do caso**.
@@ -364,7 +335,7 @@ Os enums:
 <img src="/wp-content/uploads/2025/08/image-1.png" class="wp-image-1883" />
 </figure>
 
-## Tipos primitivos
+## Tipos primitivos {legacyAnchor="Tipos_primitivos"}
 
 Os tipos primitivos são tipos de dados especiais internos à linguagem, não sendo objetos criados a partir de uma classe.
 
@@ -450,13 +421,13 @@ boolean
 
 Obs.: **String** não é tipo primitivo, é classe.
 
-### Números inteiros
+### Números inteiros {legacyAnchor="Números_inteiros"}
 
 <figure class="wp-block-image size-full">
 <img src="/wp-content/uploads/2025/08/image-5.png" class="wp-image-1908" />
 </figure>
 
-### Números de ponto flutuante
+### Números de ponto flutuante {legacyAnchor="Números_de_ponto_flutuante"}
 
 <figure class="wp-block-image aligncenter size-full">
 <img src="/wp-content/uploads/2025/08/image-6.png" class="wp-image-1910" />
@@ -464,7 +435,7 @@ Obs.: **String** não é tipo primitivo, é classe.
 
 As variáveis do tipo ***double*** armazenam valores com maior magnitude e precisão do que as do tipo ***float***, e devem ser preferivelmente empregadas quando a precisão do valor for um fator importante.
 
-### Caracteres: *char*
+### Caracteres: *char* {legacyAnchor="Caracteres:_char"}
 
 - Permite armazenar um caractere Unicode (utilizando 16 bits).
 - Valor mínimo: ‘\u0000’ (ou 0); valor máximo: ‘\uffff’ (ou 65535).
@@ -472,7 +443,7 @@ As variáveis do tipo ***double*** armazenam valores com maior magnitude e preci
 - Representa dados relacionados a texto (letras, símbolos e caracteres especiais).
 - **String** (classe) armazena um conjunto de caracteres.
 
-### Valores lógicos: *boolean*
+### Valores lógicos: *boolean* {legacyAnchor="Valores_lógicos:_boolean"}
 
 - Permite armazenar um valor lógico nos estados *true *ou *false* (utilizando 1 bit).
 - Valor padrão: *false*.
@@ -481,7 +452,7 @@ As variáveis do tipo ***double*** armazenam valores com maior magnitude e preci
 <img src="/wp-content/uploads/2025/08/image-3-1024x438.png" class="wp-image-1885" />
 </figure>
 
-## *Casting* (conversão de tipo)
+## *Casting* (conversão de tipo) {legacyAnchor="Casting_conversão_de_tipo"}
 
 A conversão de tipo acontece quando se atribui um valor de um tipo de dado primitivo a outro tipo.
 
@@ -496,7 +467,7 @@ Em Java, existem dois tipos de conversão:
 > ***Narrowing (restrição)***: converter <span style="text-decoration: underline;">manualmente </span>um tipo maior em um tipo menor:\
 > *double* → *float* → *long* → *int* → *char* → *short* → *byte*
 
-## *Wrapper* Classes
+## *Wrapper* Classes {legacyAnchor="Wrapper_Classes"}
 
 As classes “Wrapper” (“embalar”, “envolver”) nos permite usar tipos primitivos como objetos.
 
@@ -508,7 +479,7 @@ São usadas em **<a href="https://soraitech.com/java-collections/" target="_blan
 <img src="/wp-content/uploads/2025/08/tabela3.png" class="wp-image-1912" />
 </figure>
 
-## Fontes
+## Fontes {legacyAnchor="Fontes"}
 
 - <a href="https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos" target="_blank" rel="noreferrer noopener">Alura</a>
 - <a href="https://codegym.cc/quests/lectures/questcore.level01.lecture01" target="_blank" rel="noreferrer noopener">CodeGym</a>

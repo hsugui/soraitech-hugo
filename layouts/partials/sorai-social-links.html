@@ -1,0 +1,12 @@
+{{ $icons := dict "medium" "icon_medium2.png" }}
+{{ range .Site.Menus.social }}
+  <a href="{{ .URL }}" aria-label="{{ .Name }}">
+    {{ $icon := string .Pre }}
+    {{ with index $icons $icon }}
+      {{ $src := printf "wp-content/uploads/2025/08/%s" . | relURL }}
+      <span class="sorai-social-glyph sorai-social-glyph-{{ $icon }}" aria-hidden="true" style="{{ printf "--sorai-icon-mask: url(%q)" $src | safeCSS }}"></span>
+    {{ else }}
+      {{ partial "icon.html" $icon }}
+    {{ end }}
+  </a>
+{{ end }}

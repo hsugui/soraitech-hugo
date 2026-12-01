@@ -2,6 +2,7 @@
 title: "API REST com Java e Spring Boot (Parte 3)"
 date: "2023-11-02T18:51:51Z"
 slug: "api-rest-com-java-e-spring-boot-parte-3"
+featureimage: "sorai-covers/2023/11/p3.png"
 url: "/api-rest-com-java-e-spring-boot-parte-3/"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
@@ -9,40 +10,10 @@ tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 
 #### Um passo a passo para você aprender a fazer uma API REST com Java e Spring Boot do começo ao fim — Parte 3: Banco de dados e Tratamento de erros
 
-<div class="wp-block-ultimate-post-table-of-content ultp-block-66ca30">
-
-<div class="ultp-block-wrapper">
-
-<div class="ultp-block-toc">
-
-<div class="ultp-toc-header">
-
-<div class="ultp-toc-heading">
-
-Índice
-
-</div>
-
-<div class="ultp-collapsible-toggle ultp-collapsible-right">
-
-<a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-open"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a><a href="javascript:;" class="ultp-collapsible-icon ultp-collapsible-hide"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzNC4xIDE5Ljk1Ij48cGF0aCBkPSJNMzIuMDUgMTkuOTQ5YTIuMDQxIDIuMDQxIDAgMCAxLTEuNDUtLjZMMTcuMDUgNS44IDMuNDk4IDE5LjM0OWEyLjA1IDIuMDUgMCAwIDEtMi45LTIuOWwxNi40NS0xNi40NSAxNi40NDggMTYuNDVhMi4wNSAyLjA1IDAgMCAxLTEuNDQ4IDMuNSIgLz48L3N2Zz4=" /></a>
-
-</div>
-
-</div>
-
-<div class="ultp-block-toc-style1 ultp-block-toc-body" style="display:block;">
-
+{{< imported-toc "Índice" >}}
 - [MySQL](#MySQL)
 - [Simplificação do JSON](#Simplificação_do_JSON)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+{{< /imported-toc >}}
 
 <div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1481_b469ad-63">
 
@@ -58,7 +29,9 @@ Esta é a parte 3 da série ***API REST com Java e Spring Boot***. Se você che
 
 Nesta Parte 3, veremos como ficou o nosso banco de dados após rodarmos o programa pela primeira vez e depois faremos uma simplificação do JSON que obtemos como resposta quando ocorre um erro.
 
-## MySQL
+![API REST com Java e Spring Boot](/wp-content/uploads/2023/11/p3.png)
+
+## MySQL {legacyAnchor="MySQL"}
 
 Como estamos utilizando o Hibernate, nossas tabelas e suas respectivas colunas são criadas automaticamente à execução da aplicação.
 
@@ -71,7 +44,7 @@ Como podemos ver, o Spring nos facilita as coisas a ponto de não termos que mex
 
 Desse modo, nosso id é a chave primária e o CPF e o e-mail são chaves únicas. Se tentarmos cadastrar um usuário com um e-mail ou um CPF que já existe no sistema, ocorrerá um erro.
 
-## Simplificação do JSON
+## Simplificação do JSON {legacyAnchor="Simplificação_do_JSON"}
 
 O próximo passo agora é simplificar o JSON enviado como resposta pelo Spring em caso de ocorrência de erros. Por padrão, é retornado a nós um JSON enorme e pouco legível. Para melhorar essa apresentação, devemos recorrer ao uso de um “interceptador”.
 

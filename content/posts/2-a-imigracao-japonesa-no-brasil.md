@@ -2,6 +2,7 @@
 title: "#2 – A imigração japonesa no Brasil"
 date: "2025-08-25T22:39:15Z"
 slug: "2-a-imigracao-japonesa-no-brasil"
+featureimage: "sorai-covers/2025/08/EP-2-IMIGRACAO.jpg"
 url: "/2-a-imigracao-japonesa-no-brasil/"
 categories: ["Português", "T Wave Podcast"]
 tags: ["imigracao", "imigracao japonesa", "japao", "samurai"]

@@ -1,0 +1,70 @@
+{{ define "main" }}
+  <div class="sorai-home">
+    <section aria-labelledby="latest-posts">
+      <h1 id="latest-posts" class="sorai-home-heading">Latest Posts</h1>
+      <div class="sorai-home-grid sorai-home-panel">
+        {{ range first 6 ((where site.RegularPages "Section" "posts").ByPublishDate.Reverse) }}
+          {{ $language := intersect (slice "English" "Português") .Params.categories }}
+          <article{{ with index $language 0 }} lang="{{ if eq . "Português" }}pt-BR{{ else }}en{{ end }}"{{ end }}>
+            <a class="sorai-post-card" href="{{ .RelPermalink }}">
+              {{ $cover := .Resources.GetMatch "{cover*,feature*}" }}
+              {{ if not $cover }}
+                {{ with partial "functions/feature-image.html" . }}
+                  {{ $cover = resources.Get . }}
+                {{ end }}
+              {{ end }}
+              {{ with $cover }}
+                <img class="sorai-post-cover nozoom" src="{{ .RelPermalink }}" alt="">
+              {{ end }}
+              <div class="sorai-post-copy">
+                <div class="sorai-post-labels">
+                  {{ range .Params.categories }}<span>{{ . }}</span>{{ end }}
+                </div>
+                <h2>{{ .Title }}</h2>
+                <time datetime="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}">{{ .PublishDate | time.Format ":date_medium" }}</time>
+                {{ $excerpt := .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+                {{ if not $excerpt }}
+                  {{ $excerpt = .Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace }}
+                {{ end }}
+                <p>{{ $excerpt | truncate 145 }}</p>
+              </div>
+            </a>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+
+    <section aria-labelledby="site-links">
+      <h2 id="site-links" class="sorai-home-heading">Site Links</h2>
+      <div class="sorai-home-grid sorai-site-grid">
+        {{ $destinations := dict "Sorai Tech Studio" "https://studio.soraitech.com/" }}
+        {{ range site.Menus.main }}
+          {{ if eq .Identifier "categories-menu" }}
+            {{ range .Children }}
+              {{ $destinations = merge $destinations (dict .Name .URL) }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ range slice "Articles" "Portfolio" "Sorai Tech Studio" "T Wave Podcast" }}
+          <a class="sorai-site-card" href="{{ index $destinations . }}">{{ . }} <span aria-hidden="true">→</span></a>
+        {{ end }}
+      </div>
+    </section>
+
+    <section aria-labelledby="recommended-reads">
+      <h2 id="recommended-reads" class="sorai-home-heading">Recommended Reads</h2>
+      <div class="sorai-home-grid sorai-home-panel sorai-home-panel--books">
+        {{ range hugo.Data.sorai_books }}
+          <article class="sorai-book">
+            <div class="sorai-book-cover">
+              <img class="nozoom" src="{{ .cover | relURL }}" alt="" loading="lazy">
+            </div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .author }}</p>
+            <a class="sorai-book-link" href="{{ .url }}" rel="sponsored nofollow noopener noreferrer" target="_blank" lang="pt-BR" aria-label="Ver produto: {{ .title }}">Ver produto</a>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  </div>
+{{ end }}
