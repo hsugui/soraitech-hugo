@@ -1,0 +1,6 @@
+{{ define "main" }}
+  <section class="sorai-library" aria-labelledby="library-heading">
+    <h1 id="library-heading" class="sorai-home-heading">{{ .Title }}</h1>
+    {{ partial "sorai-books.html" (dict "books" hugo.Data.sorai_books "heading" "h2") }}
+  </section>
+{{ end }}

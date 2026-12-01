@@ -53,18 +53,10 @@
 
     <section aria-labelledby="recommended-reads">
       <h2 id="recommended-reads" class="sorai-home-heading">Recommended Reads</h2>
-      <div class="sorai-home-grid sorai-home-panel sorai-home-panel--books">
-        {{ range hugo.Data.sorai_books }}
-          <article class="sorai-book">
-            <div class="sorai-book-cover">
-              <img class="nozoom" src="{{ .cover | relURL }}" alt="" loading="lazy">
-            </div>
-            <h3>{{ .title }}</h3>
-            <p>{{ .author }}</p>
-            <a class="sorai-book-link" href="{{ .url }}" rel="sponsored nofollow noopener noreferrer" target="_blank" lang="pt-BR" aria-label="Ver produto: {{ .title }}">Ver produto</a>
-          </article>
-        {{ end }}
-      </div>
+      {{ partial "sorai-books.html" (dict "books" (where hugo.Data.sorai_books "home" true) "heading" "h3") }}
+      {{ with site.GetPage "/pages/library" }}
+        <div class="sorai-library-more"><a href="{{ .RelPermalink }}">View all books</a></div>
+      {{ end }}
     </section>
   </div>
 {{ end }}
