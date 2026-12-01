@@ -1,0 +1,5 @@
+---
+title: Português
+aliases:
+  - /portugues/
+---
