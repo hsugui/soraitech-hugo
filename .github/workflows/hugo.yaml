@@ -1,0 +1,58 @@
+name: Publish Soraitech
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
+    steps:
+      - name: Check out the site and theme
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Read GitHub Pages settings
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Install Hugo 0.170.1
+        run: |
+          hugo_bin="$RUNNER_TEMP/hugo-bin"
+          mkdir -p "$hugo_bin"
+          curl -fsSL -o "$hugo_bin/hugo.tar.gz" \
+            https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz
+          tar -xzf "$hugo_bin/hugo.tar.gz" -C "$hugo_bin" hugo
+          printf '%s\n' "$hugo_bin" >> "$GITHUB_PATH"
+
+      - name: Build the site
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+          HUGO_CANONIFYURLS: 'true'
+        run: hugo build --gc --minify --baseURL "${PAGES_BASE_URL%/}/"
+
+      - name: Package the generated site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+      - name: Publish the site
+        id: deploy
+        uses: actions/deploy-pages@v5
