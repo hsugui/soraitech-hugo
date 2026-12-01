@@ -5,25 +5,22 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: github-pages
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
 
     steps:
       - name: Check out the site and theme
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
           fetch-depth: 0
@@ -31,14 +28,17 @@ jobs:
 
       - name: Read GitHub Pages settings
         id: pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - name: Install Hugo 0.170.1
+        env:
+          HUGO_SHA256: 841a5462853aefc9942e4de1e8a5d75584b6a5181941e6ad3f1d745190e03cd8
         run: |
           hugo_bin="$RUNNER_TEMP/hugo-bin"
           mkdir -p "$hugo_bin"
           curl -fsSL -o "$hugo_bin/hugo.tar.gz" \
             https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz
+          printf '%s  %s\n' "$HUGO_SHA256" "$hugo_bin/hugo.tar.gz" | sha256sum -c -
           tar -xzf "$hugo_bin/hugo.tar.gz" -C "$hugo_bin" hugo
           printf '%s\n' "$hugo_bin" >> "$GITHUB_PATH"
 
@@ -49,10 +49,21 @@ jobs:
         run: hugo build --gc --minify --baseURL "${PAGES_BASE_URL%/}/"
 
       - name: Package the generated site
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: public
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
+    steps:
       - name: Publish the site
         id: deploy
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
