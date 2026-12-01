@@ -482,7 +482,7 @@ html:has(.sorai-mobile-menu[open]) {
 }
 
 .sorai-post-copy h2,
-.sorai-book h3 {
+.sorai-book :is(h2, h3) {
   font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.35;
@@ -544,8 +544,32 @@ html:has(.sorai-mobile-menu[open]) {
   color: var(--sorai-charcoal);
 }
 
-.sorai-home-panel--books {
+.sorai-books-grid {
   row-gap: 1.75rem;
+}
+
+.sorai-library {
+  padding-block: 1.25rem 2.5rem;
+}
+
+.sorai-books-disclosure {
+  margin: 0 auto 1rem;
+  max-width: 54ch;
+  color: var(--sorai-gray);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.sorai-library-more {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.sorai-library-more a {
+  color: var(--sorai-purple);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .sorai-book {
@@ -571,8 +595,13 @@ html:has(.sorai-mobile-menu[open]) {
   object-fit: contain;
 }
 
-.sorai-book-link {
+.sorai-book-action {
   margin-top: auto;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.sorai-book-link {
   padding: 0.45rem;
   border-radius: 0.35rem;
   background: var(--sorai-purple);
@@ -585,9 +614,19 @@ html:has(.sorai-mobile-menu[open]) {
   background: var(--sorai-purple-hover);
 }
 
-.sorai-home a:focus-visible {
+:is(.sorai-home, .sorai-library) a:focus-visible {
   outline: 2px solid var(--sorai-purple-hover);
   outline-offset: 3px;
+}
+
+@media (min-width: 1061px) {
+  .sorai-library .sorai-books-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .sorai-library .sorai-book-cover {
+    height: 12rem;
+  }
 }
 
 @media (max-width: 520px) {

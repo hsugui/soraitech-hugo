@@ -1,0 +1,21 @@
+<p class="sorai-books-disclosure" lang="pt-BR">Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas</p>
+<div class="sorai-home-grid sorai-home-panel sorai-books-grid">
+  {{ $heading := .heading }}
+  {{ range .books }}
+    <article class="sorai-book">
+      <div class="sorai-book-cover">
+        <img class="nozoom" src="{{ .cover | relURL }}" alt="" loading="lazy">
+      </div>
+      {{ if eq $heading "h2" }}
+        <h2>{{ .title }}</h2>
+      {{ else }}
+        <h3>{{ .title }}</h3>
+      {{ end }}
+      <p>{{ .author }}</p>
+      <div class="sorai-book-action" lang="pt-BR">
+        <a class="sorai-book-link" href="{{ .url }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Ver na Amazon</a>
+        <p>Link de afiliado</p>
+      </div>
+    </article>
+  {{ end }}
+</div>

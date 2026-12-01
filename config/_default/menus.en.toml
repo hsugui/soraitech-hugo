@@ -22,6 +22,10 @@
   pageRef = "/categories/t-wave-podcast"
   weight = 30
 [[main]]
+  name = "Library"
+  pageRef = "/pages/library"
+  weight = 30
+[[main]]
   name = "Contact"
   pageRef = "/pages/contact"
   weight = 40
