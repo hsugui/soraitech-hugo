@@ -553,7 +553,7 @@ html:has(.sorai-mobile-menu[open]) {
 }
 
 .sorai-books-disclosure {
-  margin: 0 auto 1rem;
+  margin: 1rem auto 0;
   color: var(--sorai-gray);
   font-size: 0.7rem;
   font-style: italic;
@@ -566,10 +566,16 @@ html:has(.sorai-mobile-menu[open]) {
 }
 
 .sorai-library-more a {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--sorai-purple);
+  border-radius: 0.35rem;
   color: var(--sorai-purple);
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+}
+
+.sorai-library-more a:hover {
+  background: var(--sorai-pale);
 }
 
 .sorai-book {
