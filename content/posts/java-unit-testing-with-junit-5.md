@@ -3,7 +3,7 @@ title: "Java Unit Testing with JUnit 5"
 date: "2025-08-17T15:50:14Z"
 slug: "java-unit-testing-with-junit-5"
 featureimage: "sorai-covers/2025/08/JUnit-1-1024x598.png"
-url: "/java-unit-testing-with-junit-5/"
+originalLanguage: "en"
 categories: ["English", "Portfolio"]
 tags: ["java", "junit5", "testing"]
 ---

@@ -1,33 +1,37 @@
 <div class="sorai-header sorai-bleed">
-  <nav class="sorai-primary-nav" aria-label="Main navigation">
+  <nav class="sorai-primary-nav" aria-label="{{ i18n "mainNav" }}">
     {{ partial "header/sorai-menu.html" . }}
   </nav>
   <a class="sorai-wordmark" href="{{ site.Home.RelPermalink }}">
-    <img class="nozoom" src="{{ "brand/sorai-tech-wordmark.png" | relURL }}" width="500" height="500" alt="Sorai Tech home">
+    <img class="nozoom" src="{{ "brand/sorai-tech-wordmark.png" | relURL }}" width="500" height="500" alt="{{ i18n "homeAlt" }}">
   </a>
-  <button type="button" class="sorai-menu-open" aria-label="Open menu" aria-haspopup="dialog" aria-controls="sorai-mobile-menu" aria-expanded="false">
+  <button type="button" class="sorai-menu-open" aria-label="{{ i18n "openMenu" }}" aria-haspopup="dialog" aria-controls="sorai-mobile-menu" aria-expanded="false">
     <span aria-hidden="true"></span>
   </button>
-  <nav class="sorai-social" aria-label="Social links and search">
-    {{ partial "sorai-social-links.html" . }}
-    {{ if site.Params.enableSearch }}
-      <button type="button" id="search-button" aria-label="Search">
-        {{ partial "icon.html" "search" }}
-      </button>
-    {{ end }}
-  </nav>
+  <div class="sorai-header-tools">
+    {{ partial "header/sorai-flags.html" . }}
+    <nav class="sorai-social" aria-label="{{ i18n "socialSearch" }}">
+      {{ partial "sorai-social-links.html" . }}
+      {{ if site.Params.enableSearch }}
+        <button type="button" id="search-button" aria-label="{{ i18n "searchAction" }}">
+          {{ partial "icon.html" "search" }}
+        </button>
+      {{ end }}
+    </nav>
+  </div>
 </div>
-<dialog id="sorai-mobile-menu" class="sorai-mobile-menu" aria-label="Site menu">
-  <button type="button" class="sorai-menu-close" aria-label="Close menu" autofocus>×</button>
+<dialog id="sorai-mobile-menu" class="sorai-mobile-menu" aria-label="{{ i18n "siteMenu" }}">
+  <button type="button" class="sorai-menu-close" aria-label="{{ i18n "closeMenu" }}" autofocus>×</button>
+  {{ partial "header/sorai-flags.html" . }}
   {{ if site.Params.enableSearch }}
     <button type="button" id="search-button-mobile" class="sorai-menu-search">
-      {{ partial "icon.html" "search" }} Search
+      {{ partial "icon.html" "search" }} {{ i18n "searchAction" }}
     </button>
   {{ end }}
-  <nav class="sorai-mobile-nav" aria-label="Main navigation">
+  <nav class="sorai-mobile-nav" aria-label="{{ i18n "mainNav" }}">
     {{ partial "header/sorai-menu.html" . }}
   </nav>
-  <nav class="sorai-social" aria-label="Social links">
+  <nav class="sorai-social" aria-label="{{ i18n "social" }}">
     {{ partial "sorai-social-links.html" . }}
   </nav>
 </dialog>

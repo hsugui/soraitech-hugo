@@ -1,3 +1,6 @@
 {{/* Blowfish may restore a dark preference saved before the fixed palette. */}}
 <script>document.documentElement.classList.remove("dark");</script>
 <link rel="stylesheet" href="{{ "fonts/ubuntu/ubuntu.css" | relURL }}">
+{{ with resources.Get "js/sorai-interface.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" defer></script>
+{{ end }}

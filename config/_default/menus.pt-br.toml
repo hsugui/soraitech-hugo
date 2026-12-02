@@ -1,0 +1,67 @@
+[[main]]
+  name = "Início"
+  pageRef = "/"
+  weight = 10
+[[main]]
+  name = "Categorias"
+  identifier = "categories-menu"
+  weight = 20
+[[main]]
+  name = "Artigos"
+  parent = "categories-menu"
+  pageRef = "/posts"
+  weight = 10
+[[main]]
+  name = "Portfólio"
+  parent = "categories-menu"
+  pageRef = "/categories/portfolio"
+  weight = 20
+[[main]]
+  name = "T Wave Podcast"
+  parent = "categories-menu"
+  pageRef = "/categories/t-wave-podcast"
+  weight = 30
+[[main]]
+  name = "Biblioteca"
+  pageRef = "/pages/library"
+  weight = 30
+[[main]]
+  name = "Contato"
+  pageRef = "/pages/contact"
+  weight = 40
+[[footer]]
+  name = "Início"
+  pageRef = "/"
+  weight = 10
+[[footer]]
+  name = "Biblioteca"
+  pageRef = "/pages/library"
+  weight = 20
+[[footer]]
+  name = "Contato"
+  pageRef = "/pages/contact"
+  weight = 30
+[[footer]]
+  name = "Política de privacidade"
+  pageRef = "/pages/privacy"
+  weight = 40
+[[social]]
+  name = "GitHub"
+  pre = "github"
+  url = "https://github.com/hsugui"
+  weight = 10
+[[social]]
+  name = "LinkedIn"
+  pre = "linkedin"
+  url = "https://www.linkedin.com/in/hsuguihura/"
+  weight = 20
+[[social]]
+  name = "Medium"
+  pre = "medium"
+  url = "https://hens.medium.com/"
+  weight = 30
+[[social]]
+  name = "Email"
+  pre = "email"
+  url = "mailto:contact@soraitech.com"
+  weight = 40

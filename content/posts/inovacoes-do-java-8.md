@@ -3,7 +3,7 @@ title: "Inovações do Java 8"
 date: "2025-08-18T12:50:08Z"
 slug: "inovacoes-do-java-8"
 featureimage: "sorai-covers/2025/08/Java8-1.png"
-url: "/inovacoes-do-java-8/"
+originalLanguage: "pt-BR"
 categories: ["Portfolio", "Português"]
 tags: ["java", "java8", "oop"]
 ---

@@ -19,6 +19,8 @@ When you open site search, your browser fetches a public index of site content f
 
 Sorai Tech has no site analytics or advertising scripts enabled. Browsing and searching the site do not require Sorai Tech cookies. The theme checks for a previously saved appearance setting in local storage. The current site uses a fixed appearance and offers no appearance control.
 
+Choosing English or Brazilian Portuguese saves your interface preference in this browser’s local storage. On the root homepage, the site uses your browser’s preferred languages until you choose an interface.
+
 ## Embedded Media
 
 Some posts embed YouTube, Spotify, and Apple Podcasts players. Your browser contacts the relevant provider when its player loads, which can happen before you press Play. Some players load as you approach them while scrolling. Providers can receive connection and device information, and interacting with a player can generate additional playback requests. Providers may use cookies or similar browser storage, subject to your browser settings and their own policies. Apple Podcasts playback can also connect to the podcast’s audio host.

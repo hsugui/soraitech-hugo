@@ -4,6 +4,39 @@
   const search = menu.querySelector("#search-button-mobile");
   const mobile = window.matchMedia("(max-width: 1060px)");
 
+  const dropdowns = document.querySelectorAll(".sorai-primary-nav .sorai-dropdown, .sorai-mobile-nav .sorai-dropdown");
+  const pointerOpened = new WeakSet();
+  for (const dropdown of dropdowns) {
+    dropdown.querySelector("summary").addEventListener("click", event => {
+      if (!dropdown.open && event.detail > 0) {
+        pointerOpened.add(dropdown);
+      } else {
+        pointerOpened.delete(dropdown);
+      }
+    });
+  }
+
+  document.addEventListener("click", event => {
+    for (const dropdown of dropdowns) {
+      if (!dropdown.contains(event.target)) dropdown.open = false;
+    }
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape") return;
+    for (const dropdown of dropdowns) {
+      if (dropdown.open && dropdown.getClientRects().length) {
+        event.preventDefault();
+        dropdown.open = false;
+        const trigger = dropdown.querySelector("summary");
+        if (pointerOpened.has(dropdown)) {
+          trigger.blur();
+        } else {
+          trigger.focus();
+        }
+      }
+    }
+  });
+
   opener.addEventListener("click", () => {
     menu.showModal();
     opener.setAttribute("aria-expanded", "true");

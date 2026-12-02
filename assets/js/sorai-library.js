@@ -26,7 +26,7 @@ function updateBooks() {
   }
 
   grid.hidden = count === 0;
-  status.textContent = count === 0 ? "No books match your filters." : "";
+  status.textContent = count === 0 ? status.dataset.empty : "";
 }
 
 filters.addEventListener("input", updateBooks);

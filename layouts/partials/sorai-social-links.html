@@ -1,6 +1,6 @@
 {{ $icons := dict "medium" "icon_medium2.png" "email" "icon_email.png" }}
 {{ range .Site.Menus.social }}
-  <a href="{{ .URL }}" aria-label="{{ .Name }}">
+  <a href="{{ .URL }}" aria-label="{{ partial "sorai-label.html" .Name }}">
     {{ $icon := string .Pre }}
     {{ with index $icons $icon }}
       {{ $src := printf "wp-content/uploads/2025/08/%s" . | relURL }}

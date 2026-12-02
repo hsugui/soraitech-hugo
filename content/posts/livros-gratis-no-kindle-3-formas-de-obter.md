@@ -3,7 +3,7 @@ title: "Livros grátis no Kindle: 3 formas de baixar"
 date: "2023-07-04T21:13:20Z"
 slug: "livros-gratis-no-kindle-3-formas-de-obter"
 featureimage: "sorai-covers/2023/07/Kindle-1024x678.jpg"
-url: "/livros-gratis-no-kindle-3-formas-de-obter/"
+originalLanguage: "pt-BR"
 categories: ["Articles"]
 tags: ["como fazer", "kindle", "tecnologia"]
 ---

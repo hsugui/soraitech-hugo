@@ -3,7 +3,7 @@ title: "Java & Object-Oriented Programming"
 date: "2025-08-17T13:31:02Z"
 slug: "java-object-oriented-programming"
 featureimage: "sorai-covers/2025/08/JavaOOP-1024x573.png"
-url: "/java-object-oriented-programming/"
+originalLanguage: "en"
 categories: ["English", "Portfolio"]
 tags: ["java", "oop"]
 ---

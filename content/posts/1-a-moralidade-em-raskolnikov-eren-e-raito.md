@@ -3,7 +3,7 @@ title: "#1 – A moralidade em Raskólnikov, Eren e Raito"
 date: "2025-08-16T21:46:16Z"
 slug: "1-a-moralidade-em-raskolnikov-eren-e-raito"
 featureimage: "sorai-covers/2025/08/Ep_2.jpg"
-url: "/1-a-moralidade-em-raskolnikov-eren-e-raito/"
+originalLanguage: "pt-BR"
 categories: ["Português", "T Wave Podcast"]
 tags: ["anime", "dostoievski", "manga", "podcast", "raito", "raskolnikov"]
 ---

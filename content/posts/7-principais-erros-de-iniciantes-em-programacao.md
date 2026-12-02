@@ -3,7 +3,7 @@ title: "7 principais erros de iniciantes em programação"
 date: "2023-06-25T21:13:28Z"
 slug: "7-principais-erros-de-iniciantes-em-programacao"
 featureimage: "sorai-covers/2023/06/Code-1024x682.jpg"
-url: "/7-principais-erros-de-iniciantes-em-programacao/"
+originalLanguage: "pt-BR"
 categories: ["Articles"]
 tags: ["erros", "iniciantes", "programacao"]
 ---

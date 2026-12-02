@@ -2,28 +2,28 @@
   <section class="sorai-library" aria-labelledby="library-heading">
     <h1 id="library-heading" class="sorai-home-heading">{{ .Title }}</h1>
     {{ $catalog := hugo.Data.sorai_books }}
-    <form class="sorai-library-filters" role="search" aria-label="Filter books" hidden>
-      <label>Search books
-        <input type="search" name="query" placeholder="Title or author">
+    <form class="sorai-library-filters" role="search" aria-label="{{ i18n "filterBooks" }}" hidden>
+      <label>{{ i18n "searchBooks" }}
+        <input type="search" name="query" placeholder="{{ i18n "titleAuthor" }}">
       </label>
-      <label>Language
+      <label>{{ i18n "language" }}
         <select name="language">
-          <option value="">All</option>
+          <option value="">{{ i18n "all" }}</option>
           {{ range sort (uniq (apply $catalog.books "index" "." "language")) }}
-            <option>{{ . }}</option>
+            <option value="{{ . }}">{{ partial "sorai-label.html" . }}</option>
           {{ end }}
         </select>
       </label>
-      <label>Category
+      <label>{{ i18n "category" }}
         <select name="category">
-          <option value="">All</option>
+          <option value="">{{ i18n "all" }}</option>
           {{ range sort $catalog.categories }}
-            <option>{{ . }}</option>
+            <option value="{{ . }}">{{ partial "sorai-label.html" . }}</option>
           {{ end }}
         </select>
       </label>
     </form>
-    <p class="sorai-library-status" role="status"></p>
+    <p class="sorai-library-status" role="status" data-empty="{{ i18n "noBooks" }}"></p>
     {{ partial "sorai-books.html" (dict "books" $catalog.books "heading" "h2" "filterable" true) }}
   </section>
   {{ with resources.Get "js/sorai-library.js" | minify | fingerprint }}

@@ -3,7 +3,7 @@ title: "React + Go (Golang) Course Project"
 date: "2025-08-17T13:08:37Z"
 slug: "react-go-course-project"
 featureimage: "sorai-covers/2025/08/godfather.jpg"
-url: "/react-go-course-project/"
+originalLanguage: "en"
 categories: ["English", "Portfolio"]
 tags: ["api", "backend", "frontend", "go", "js", "rest"]
 ---

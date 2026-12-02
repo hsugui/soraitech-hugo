@@ -5,3 +5,14 @@
 [[mounts]]
   source = "static/wp-content/uploads"
   target = "assets/sorai-covers"
+
+[[mounts]]
+  source = "content"
+  target = "content"
+
+[[mounts]]
+  source = "content/posts"
+  target = "content/posts"
+  files = ["! _index*.md"]
+  [mounts.sites.matrix]
+    languages = ["pt-br"]
