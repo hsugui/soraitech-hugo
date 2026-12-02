@@ -22,7 +22,7 @@ build:
 
 <div class="kt-inside-inner-col">
 
-[\[\]\[\] Articles Technical posts, tutorials, and insights on programming, software development, and related technologies](/posts/)
+[\[\]\[\] Articles Technical posts, tutorials, and insights on programming, software development, and related technologies](/articles/)
 
 [\[\]\[\] Sorai Tech Studio Development of professional websites and client-focused pages, from design to deployment.](https://studio.soraitech.com/)
 

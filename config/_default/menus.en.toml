@@ -34,6 +34,10 @@
   pageRef = "/"
   weight = 10
 [[footer]]
+  name = "Library"
+  pageRef = "/pages/library"
+  weight = 20
+[[footer]]
   name = "Contact"
   pageRef = "/pages/contact"
   weight = 30
