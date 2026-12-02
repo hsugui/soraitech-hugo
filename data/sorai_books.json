@@ -1,6 +1,11 @@
 {
-  "unassignedCategories": [
-    "Philosophy & Social Sciences"
+  "categories": [
+    "Comics & Manga",
+    "Economics",
+    "Literature",
+    "Personal Development",
+    "Philosophy & Social Sciences",
+    "Software Development"
   ],
   "books": [
     {
@@ -22,8 +27,7 @@
       "url": "https://amzn.to/4oLEXkl",
       "language": "Português",
       "categories": [
-        "Software Development",
-        "Programming Fundamentals"
+        "Software Development"
       ]
     },
     {
@@ -34,8 +38,7 @@
       "url": "https://amzn.to/3VgObr7",
       "language": "Português",
       "categories": [
-        "Software Development",
-        "Programming Fundamentals"
+        "Software Development"
       ]
     },
     {

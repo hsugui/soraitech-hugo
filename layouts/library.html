@@ -2,10 +2,6 @@
   <section class="sorai-library" aria-labelledby="library-heading">
     <h1 id="library-heading" class="sorai-home-heading">{{ .Title }}</h1>
     {{ $catalog := hugo.Data.sorai_books }}
-    {{ $categories := $catalog.unassignedCategories }}
-    {{ range $catalog.books }}
-      {{ $categories = $categories | append .categories }}
-    {{ end }}
     <form class="sorai-library-filters" role="search" aria-label="Filter books" hidden>
       <label>Search books
         <input type="search" name="query" placeholder="Title or author">
@@ -21,7 +17,7 @@
       <label>Category
         <select name="category">
           <option value="">All</option>
-          {{ range sort (uniq $categories) }}
+          {{ range sort $catalog.categories }}
             <option>{{ . }}</option>
           {{ end }}
         </select>
