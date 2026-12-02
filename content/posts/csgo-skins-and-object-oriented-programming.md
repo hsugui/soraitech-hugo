@@ -3,7 +3,7 @@ title: "CS:GO Skins and Object Oriented Programming"
 date: "2025-08-17T19:57:29Z"
 slug: "csgo-skins-and-object-oriented-programming"
 featureimage: "sorai-covers/2025/08/CS1.jpg"
-url: "/csgo-skins-and-object-oriented-programming/"
+originalLanguage: "en"
 categories: ["Articles", "English"]
 tags: ["csgo", "java", "oop", "skins"]
 ---

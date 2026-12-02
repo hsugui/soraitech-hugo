@@ -3,7 +3,7 @@ title: "#4 – Começando a programar: dicas para iniciantes"
 date: "2025-08-28T10:07:49Z"
 slug: "4-comecando-a-programar-dicas-para-iniciantes"
 featureimage: "sorai-covers/2025/08/EP-2.jpg"
-url: "/4-comecando-a-programar-dicas-para-iniciantes/"
+originalLanguage: "pt-BR"
 categories: ["Português", "T Wave Podcast"]
 tags: ["dev", "dicas", "programacao", "software development"]
 ---

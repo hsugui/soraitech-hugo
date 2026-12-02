@@ -13,7 +13,7 @@
         {{ with index $icons .Name }}
           <a class="sorai-contact-card" href="{{ $entry.URL }}">
             <img class="nozoom" src="{{ printf "wp-content/uploads/2025/08/%s" . | relURL }}" width="512" height="512" alt="">
-            <span>{{ $entry.Name }}</span>
+            <span>{{ partial "sorai-label.html" $entry.Name }}</span>
           </a>
         {{ end }}
       {{ end }}

@@ -3,7 +3,7 @@ title: "10 inovações tecnológicas revolucionárias"
 date: "2023-06-18T20:28:25Z"
 slug: "as-10-inovacoes-tecnologicas-mais-revolucionarias"
 featureimage: "sorai-covers/2023/06/Inovacoes-tecnologicas-1024x614.jpg"
-url: "/as-10-inovacoes-tecnologicas-mais-revolucionarias/"
+originalLanguage: "pt-BR"
 categories: ["Articles"]
 tags: ["historia", "inovacoes", "tecnologia"]
 ---

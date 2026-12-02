@@ -3,7 +3,7 @@ title: "What esports taught me about teamwork"
 date: "2025-08-17T20:11:13Z"
 slug: "what-esports-taught-me-about-teamwork"
 featureimage: "sorai-covers/2025/08/Esports4-1024x683.jpg"
-url: "/what-esports-taught-me-about-teamwork/"
+originalLanguage: "en"
 categories: ["Articles", "English"]
 tags: ["communication", "csgo", "esports", "teamwork"]
 ---

@@ -1,6 +1,6 @@
 <footer class="sorai-footer sorai-bleed">
   <div class="sorai-footer-bar sorai-bleed">
-    <nav class="sorai-social" aria-label="Social links">
+    <nav class="sorai-social" aria-label="{{ i18n "social" }}">
       {{ partial "sorai-social-links.html" . }}
     </nav>
     <small>© {{ now.Year }} Sorai Tech</small>
@@ -17,9 +17,9 @@
       {{ end }}
     </nav>
     <a class="sorai-footer-mark" href="{{ site.Home.RelPermalink }}">
-      <img src="{{ "brand/sorai-tech-mark.png" | relURL }}" width="512" height="512" loading="lazy" alt="Sorai Tech home">
+      <img src="{{ "brand/sorai-tech-mark.png" | relURL }}" width="512" height="512" loading="lazy" alt="{{ i18n "homeAlt" }}">
     </a>
-    <nav aria-label="Footer menu">
+    <nav aria-label="{{ i18n "footerMenu" }}">
       <h2>Menu</h2>
       <ul>
         {{ range .Site.Menus.footer }}
@@ -28,17 +28,17 @@
       </ul>
     </nav>
   </div>
-  <section class="sorai-donations" aria-label="Buy me a coffee">
-    <h2>Buy me a coffee</h2>
+  <section class="sorai-donations" aria-label="{{ i18n "donate" }}">
+    <h2>{{ i18n "donate" }}</h2>
     <div class="sorai-donation-methods">
       <div>
-        <h3>On-chain</h3>
-        <img src="{{ "wp-content/uploads/2025/08/btc_qrcode.png" | relURL }}" width="200" height="200" loading="lazy" alt="Bitcoin on-chain donation QR code">
+        <h3>{{ i18n "onChain" }}</h3>
+        <img src="{{ "wp-content/uploads/2025/08/btc_qrcode.png" | relURL }}" width="200" height="200" loading="lazy" alt="{{ i18n "btcQr" }}">
         <p>₿ <code>bc1qut6ucgf6c88v6z8qhzu767dpnzuectytqdk8j9</code></p>
       </div>
       <div>
         <h3>Lightning</h3>
-        <img src="{{ "wp-content/uploads/2025/09/WoS.jpeg" | relURL }}" width="200" height="200" loading="lazy" alt="Bitcoin Lightning donation QR code">
+        <img src="{{ "wp-content/uploads/2025/09/WoS.jpeg" | relURL }}" width="200" height="200" loading="lazy" alt="{{ i18n "lnQr" }}">
         <p>⚡ <code>meanknight53@walletofsatoshi.com</code></p>
       </div>
     </div>

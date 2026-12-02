@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <h1 class="mt-5 text-4xl font-extrabold">{{ .Title }}</h1>
+  <label class="sorai-entry-filter" hidden>{{ i18n "language" }}
+    <select>
+      <option value="">{{ i18n "all" }}</option>
+      <option value="en">{{ i18n "english" }}</option>
+      <option value="pt-BR">{{ i18n "portuguese" }}</option>
+    </select>
+  </label>
+  <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+    {{ range .RegularPages.ByPublishDate.Reverse }}
+      <div data-entry-language="{{ .Params.originalLanguage }}">
+        <span>{{ i18n (cond (eq .Params.originalLanguage "en") "english" "portuguese") }}</span>
+        {{ partial "article-link/card.html" . }}
+      </div>
+    {{ end }}
+  </div>
+  {{ with resources.Get "js/sorai-entries.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}"></script>
+  {{ end }}
+{{ end }}

@@ -3,7 +3,7 @@ title: "Consumindo API com Java, Spring Boot e Gradle"
 date: "2023-11-04T21:23:18Z"
 slug: "consumindo-api-com-java-spring-boot-e-gradle"
 featureimage: "sorai-covers/2023/10/ghibli.jpg.webp"
-url: "/consumindo-api-com-java-spring-boot-e-gradle/"
+originalLanguage: "pt-BR"
 categories: ["Articles", "Português"]
 tags: ["api", "gradle", "java", "rest", "spring"]
 ---

@@ -3,7 +3,7 @@ title: "Banco de Dados Relacional"
 date: "2025-08-18T16:37:11Z"
 slug: "banco-de-dados-relacional"
 featureimage: "sorai-covers/2025/08/DB.png"
-url: "/banco-de-dados-relacional/"
+originalLanguage: "pt-BR"
 categories: ["Portfolio", "Português"]
 tags: ["banco de dados", "relational database", "sgbd", "sql"]
 ---

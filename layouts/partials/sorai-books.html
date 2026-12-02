@@ -13,8 +13,8 @@
       {{ end }}
       <p>{{ .author }}</p>
       <div class="sorai-book-action">
-        <a class="sorai-book-link" href="{{ .url }}" rel="sponsored nofollow noopener noreferrer" target="_blank">View on Amazon</a>
-        <p>Affiliate link</p>
+        <a class="sorai-book-link" href="{{ .url }}" rel="sponsored nofollow noopener noreferrer" target="_blank">{{ i18n "viewAmazon" }}</a>
+        <p>{{ i18n "affiliate" }}</p>
       </div>
     </article>
   {{ end }}

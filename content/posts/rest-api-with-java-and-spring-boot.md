@@ -3,7 +3,7 @@ title: "REST API with Java and Spring Boot"
 date: "2025-08-17T19:19:53Z"
 slug: "rest-api-with-java-and-spring-boot"
 featureimage: "sorai-covers/2025/08/java-spring-rest.jpg"
-url: "/rest-api-with-java-and-spring-boot/"
+originalLanguage: "en"
 categories: ["Articles", "English"]
 tags: ["api", "java", "rest", "spring"]
 ---

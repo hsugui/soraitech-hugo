@@ -3,7 +3,7 @@ title: "API REST: confira as 9 melhores práticas"
 date: "2023-06-04T18:42:56Z"
 slug: "as-9-melhores-praticas-para-uma-api-rest"
 featureimage: "sorai-covers/2023/06/rest.png"
-url: "/as-9-melhores-praticas-para-uma-api-rest/"
+originalLanguage: "pt-BR"
 categories: ["Articles"]
 tags: ["api rest", "boas praticas", "dicas", "melhores praticas", "programacao"]
 ---

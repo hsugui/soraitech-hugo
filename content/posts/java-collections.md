@@ -3,7 +3,7 @@ title: "Java Collections"
 date: "2025-08-18T11:26:33Z"
 slug: "java-collections"
 featureimage: "sorai-covers/2025/08/collections.png"
-url: "/java-collections/"
+originalLanguage: "pt-BR"
 categories: ["Portfolio", "Português"]
 tags: ["collections", "java", "oop", "programacao"]
 ---

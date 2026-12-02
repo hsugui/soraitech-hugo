@@ -3,7 +3,7 @@ title: "External API with Java, Spring Boot and Gradle"
 date: "2023-10-29T21:12:51Z"
 slug: "external-api-with-java-spring-boot-and-gradle"
 featureimage: "sorai-covers/2023/10/ghibli.jpg.webp"
-url: "/external-api-with-java-spring-boot-and-gradle/"
+originalLanguage: "en"
 categories: ["Articles", "English"]
 tags: ["api", "gradle", "java", "rest", "spring"]
 ---

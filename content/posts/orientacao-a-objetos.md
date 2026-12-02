@@ -3,7 +3,7 @@ title: "Orientação a Objetos"
 date: "2025-08-17T22:00:43Z"
 slug: "orientacao-a-objetos"
 featureimage: "sorai-covers/2025/08/OrientacaoObjetos.png"
-url: "/orientacao-a-objetos/"
+originalLanguage: "pt-BR"
 categories: ["Portfolio", "Português"]
 tags: ["java", "oop"]
 ---

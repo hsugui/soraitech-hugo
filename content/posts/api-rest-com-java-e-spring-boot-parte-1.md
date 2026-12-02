@@ -3,7 +3,7 @@ title: "API REST com Java e Spring Boot (Parte 1)"
 date: "2023-11-02T18:37:02Z"
 slug: "api-rest-com-java-e-spring-boot-parte-1"
 featureimage: "sorai-covers/2023/11/image-1-2.jpg"
-url: "/api-rest-com-java-e-spring-boot-parte-1/"
+originalLanguage: "pt-BR"
 categories: ["Articles", "Português"]
 tags: ["como fazer", "java", "rest", "spring", "tecnologia"]
 ---
