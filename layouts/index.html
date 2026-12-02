@@ -53,7 +53,7 @@
 
     <section aria-labelledby="recommended-reads">
       <h2 id="recommended-reads" class="sorai-home-heading">Recommended Reads</h2>
-      {{ partial "sorai-books.html" (dict "books" (where hugo.Data.sorai_books "home" true) "heading" "h3") }}
+      {{ partial "sorai-books.html" (dict "books" (where hugo.Data.sorai_books.books "home" true) "heading" "h3") }}
       {{ with site.GetPage "/pages/library" }}
         <div class="sorai-library-more"><a href="{{ .RelPermalink }}">View all books</a></div>
       {{ end }}

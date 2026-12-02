@@ -1,6 +1,36 @@
 {{ define "main" }}
   <section class="sorai-library" aria-labelledby="library-heading">
     <h1 id="library-heading" class="sorai-home-heading">{{ .Title }}</h1>
-    {{ partial "sorai-books.html" (dict "books" hugo.Data.sorai_books "heading" "h2") }}
+    {{ $catalog := hugo.Data.sorai_books }}
+    {{ $categories := $catalog.unassignedCategories }}
+    {{ range $catalog.books }}
+      {{ $categories = $categories | append .categories }}
+    {{ end }}
+    <form class="sorai-library-filters" role="search" aria-label="Filter books" hidden>
+      <label>Search books
+        <input type="search" name="query" placeholder="Title or author">
+      </label>
+      <label>Language
+        <select name="language">
+          <option value="">All</option>
+          {{ range sort (uniq (apply $catalog.books "index" "." "language")) }}
+            <option>{{ . }}</option>
+          {{ end }}
+        </select>
+      </label>
+      <label>Category
+        <select name="category">
+          <option value="">All</option>
+          {{ range sort (uniq $categories) }}
+            <option>{{ . }}</option>
+          {{ end }}
+        </select>
+      </label>
+    </form>
+    <p class="sorai-library-status" role="status"></p>
+    {{ partial "sorai-books.html" (dict "books" $catalog.books "heading" "h2" "filterable" true) }}
   </section>
+  {{ with resources.Get "js/sorai-library.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
 {{ end }}

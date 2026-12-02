@@ -1,7 +1,8 @@
 <div class="sorai-home-grid sorai-home-panel sorai-books-grid">
   {{ $heading := .heading }}
+  {{ $filterable := .filterable }}
   {{ range .books }}
-    <article class="sorai-book">
+    <article class="sorai-book"{{ if $filterable }} data-language="{{ .language }}" data-categories="{{ .categories | jsonify }}"{{ end }}>
       <div class="sorai-book-cover">
         <img class="nozoom" src="{{ .cover | relURL }}" alt="" loading="lazy">
       </div>

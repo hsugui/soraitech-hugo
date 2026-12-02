@@ -1,65 +1,108 @@
-[
-  {
-    "title": "Código Limpo",
-    "author": "Robert C. Martin",
-    "cover": "wp-content/uploads/2025/08/Codigo-Limpo-1024x1007.jpg",
-    "home": true,
-    "url": "https://amzn.to/41T4vlE"
-  },
-  {
-    "title": "Lógica de Programação",
-    "author": "P. Silveira e A. Almeida",
-    "cover": "wp-content/uploads/2023/06/logica.jpg",
-    "home": true,
-    "url": "https://amzn.to/4oLEXkl"
-  },
-  {
-    "title": "Entendendo Algoritmos",
-    "author": "Aditya Y. Bhargava",
-    "cover": "wp-content/uploads/2023/06/algorit.jpg",
-    "home": true,
-    "url": "https://amzn.to/3VgObr7"
-  },
-  {
-    "title": "Crime e Castigo",
-    "author": "Fiódor Dostoiévski",
-    "cover": "wp-content/uploads/2025/08/Dostoievski-1024x997.jpg",
-    "home": true,
-    "url": "https://amzn.to/4lFDJUR"
-  },
-  {
-    "title": "A Montanha Mágica",
-    "author": "Thomas Mann",
-    "cover": "wp-content/uploads/2025/08/Mann-954x1024.jpg",
-    "home": true,
-    "url": "https://amzn.to/4lAZLbm"
-  },
-  {
-    "title": "Death Note — Black Edition",
-    "author": "T. Ohba e T. Obata",
-    "cover": "wp-content/uploads/2025/08/Death-Note.jpg",
-    "home": true,
-    "url": "https://amzn.to/41PA3Jd"
-  },
-  {
-    "title": "Bitcoin — A Moeda na Era Digital",
-    "author": "Fernando Ulrich",
-    "cover": "wp-content/uploads/2025/08/Bitcoin.jpg",
-    "home": true,
-    "url": "https://amzn.to/4mvY1Si"
-  },
-  {
-    "title": "Obra Poética de Fernando Pessoa",
-    "author": "Fernando Pessoa",
-    "cover": "wp-content/uploads/2025/08/Fernando-Pessoa-1.jpg",
-    "home": true,
-    "url": "https://amzn.to/4mn49vR"
-  },
-  {
-    "title": "Absolute Sandman — Edição Definitiva",
-    "author": "Neil Gaiman",
-    "cover": "wp-content/uploads/2025/08/Sandman.jpg",
-    "home": true,
-    "url": "https://amzn.to/4mV9N8w"
-  }
-]
+{
+  "unassignedCategories": [
+    "Philosophy & Social Sciences"
+  ],
+  "books": [
+    {
+      "title": "Código Limpo",
+      "author": "Robert C. Martin",
+      "cover": "wp-content/uploads/2025/08/Codigo-Limpo-1024x1007.jpg",
+      "home": true,
+      "url": "https://amzn.to/41T4vlE",
+      "language": "Português",
+      "categories": [
+        "Software Development"
+      ]
+    },
+    {
+      "title": "Lógica de Programação",
+      "author": "P. Silveira e A. Almeida",
+      "cover": "wp-content/uploads/2023/06/logica.jpg",
+      "home": true,
+      "url": "https://amzn.to/4oLEXkl",
+      "language": "Português",
+      "categories": [
+        "Software Development",
+        "Programming Fundamentals"
+      ]
+    },
+    {
+      "title": "Entendendo Algoritmos",
+      "author": "Aditya Y. Bhargava",
+      "cover": "wp-content/uploads/2023/06/algorit.jpg",
+      "home": true,
+      "url": "https://amzn.to/3VgObr7",
+      "language": "Português",
+      "categories": [
+        "Software Development",
+        "Programming Fundamentals"
+      ]
+    },
+    {
+      "title": "Crime e Castigo",
+      "author": "Fiódor Dostoiévski",
+      "cover": "wp-content/uploads/2025/08/Dostoievski-1024x997.jpg",
+      "home": true,
+      "url": "https://amzn.to/4lFDJUR",
+      "language": "Português",
+      "categories": [
+        "Literature"
+      ]
+    },
+    {
+      "title": "A Montanha Mágica",
+      "author": "Thomas Mann",
+      "cover": "wp-content/uploads/2025/08/Mann-954x1024.jpg",
+      "home": true,
+      "url": "https://amzn.to/4lAZLbm",
+      "language": "Português",
+      "categories": [
+        "Literature"
+      ]
+    },
+    {
+      "title": "Death Note — Black Edition",
+      "author": "T. Ohba e T. Obata",
+      "cover": "wp-content/uploads/2025/08/Death-Note.jpg",
+      "home": true,
+      "url": "https://amzn.to/41PA3Jd",
+      "language": "Português",
+      "categories": [
+        "Comics & Manga"
+      ]
+    },
+    {
+      "title": "Bitcoin — A Moeda na Era Digital",
+      "author": "Fernando Ulrich",
+      "cover": "wp-content/uploads/2025/08/Bitcoin.jpg",
+      "home": true,
+      "url": "https://amzn.to/4mvY1Si",
+      "language": "Português",
+      "categories": [
+        "Economics"
+      ]
+    },
+    {
+      "title": "Obra Poética de Fernando Pessoa",
+      "author": "Fernando Pessoa",
+      "cover": "wp-content/uploads/2025/08/Fernando-Pessoa-1.jpg",
+      "home": true,
+      "url": "https://amzn.to/4mn49vR",
+      "language": "Português",
+      "categories": [
+        "Literature"
+      ]
+    },
+    {
+      "title": "Absolute Sandman — Edição Definitiva",
+      "author": "Neil Gaiman",
+      "cover": "wp-content/uploads/2025/08/Sandman.jpg",
+      "home": true,
+      "url": "https://amzn.to/4mV9N8w",
+      "language": "Português",
+      "categories": [
+        "Comics & Manga"
+      ]
+    }
+  ]
+}
