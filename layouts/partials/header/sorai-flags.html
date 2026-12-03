@@ -7,6 +7,9 @@
     {{ end }}
     {{ $english := eq .Language.Lang "en" }}
     {{ $name := cond $english "English" "Português do Brasil" }}
-    <a aria-label="{{ $name }}" title="{{ $name }}" data-interface="{{ .Language.Lang }}" lang="{{ .Language.Locale }}" href="{{ $destination.RelPermalink }}"{{ if eq $page.Lang .Language.Lang }} aria-current="true"{{ end }}><span aria-hidden="true">{{ cond $english "🇺🇸" "🇧🇷" }}</span></a>
+    {{ $flag := cond $english "flags/us.svg" "flags/br.svg" }}
+    <a aria-label="{{ $name }}" title="{{ $name }}" data-interface="{{ .Language.Lang }}" lang="{{ .Language.Locale }}" href="{{ $destination.RelPermalink }}"{{ if eq $page.Lang .Language.Lang }} aria-current="true"{{ end }}>
+      <img class="nozoom" src="{{ $flag | relURL }}" alt="" width="22" height="22">
+    </a>
   {{ end }}
 </span>

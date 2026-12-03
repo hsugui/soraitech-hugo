@@ -47,9 +47,12 @@
 
     <section aria-labelledby="recommended-reads">
       <h2 id="recommended-reads" class="sorai-home-heading">{{ i18n "reads" }}</h2>
-      {{ $edition := cond (eq site.Language.Lang "en") "English" "Português" }}
-      {{ with where (where hugo.Data.sorai_books.books "home" true) "language" $edition }}
-        {{ partial "sorai-books.html" (dict "books" . "heading" "h3") }}
+      {{ $books := where (where hugo.Data.sorai_books.books "home" true) "language" "Português" }}
+      {{ if eq site.Language.Lang "en" }}
+        <p class="mb-4 text-center">These editions are in Portuguese and available on Amazon Brazil.</p>
+        {{ partial "sorai-books.html" (dict "books" $books "heading" "h3") }}
+      {{ else if $books }}
+        {{ partial "sorai-books.html" (dict "books" $books "heading" "h3") }}
       {{ else }}
         <p class="sorai-books-disclosure">{{ i18n "noRecommendations" }}</p>
       {{ end }}

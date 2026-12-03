@@ -19,4 +19,8 @@
     </article>
   {{ end }}
 </div>
-<p class="sorai-books-disclosure" lang="pt-BR">(Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas)</p>
+{{ if eq site.Language.Lang "en" }}
+  <p class="sorai-books-disclosure" lang="en">(As an Amazon Associate I earn from qualifying purchases)</p>
+{{ else }}
+  <p class="sorai-books-disclosure" lang="pt-BR">(Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas)</p>
+{{ end }}
