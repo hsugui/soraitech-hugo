@@ -246,9 +246,18 @@ main :is(h1, h2) {
   text-decoration: underline;
 }
 
+.sorai-footer-mark {
+  cursor: pointer;
+}
+
 .sorai-footer-mark img {
+  cursor: inherit;
   width: 15rem;
   height: auto;
+}
+
+#scroll-to-top a:hover {
+  color: var(--sorai-purple);
 }
 
 .sorai-footer-menu nav:last-child,
